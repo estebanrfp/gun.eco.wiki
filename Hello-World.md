@@ -1,6 +1,6 @@
-Let's create a simple Hello World app in 1 small file that will contain both our HTML and JS code:
+Creemos una aplicación simple Hello World en 1 archivo pequeño que contendrá nuestro código HTML y JS:
 
-> This editors has a live preview. You can change the code and see the result right away.
+> Este editor tiene una vista previa en vivo. Puede cambiar el código y ver el resultado de inmediato.
 
 ```html
 ::: {codepen: 'link', tab1: 'codemirror'} :::
@@ -31,15 +31,15 @@ Let's create a simple Hello World app in 1 small file that will contain both our
 </html>
 ```
 
-Try it out but entering your name above. The hello message will show your name.
+Pruébelo pero ingrese su nombre arriba. El mensaje de saludo mostrará su nombre.
 
-Now refresh the whole page. After the refresh your name will still be there as GUN will load it for you.
+Ahora actualice toda la página. Después de la actualización, su nombre seguirá allí, ya que GUN lo cargará por usted.
 
-### What's going on?
+### Que esta pasando?
 
-First we load GUN with `<script src="https://cdn.jsdelivr.net/npm/gun/gun.js"></script>` and initialize it with `var gun = Gun()`.
+Primero cargamos GUN con `<script src="https://cdn.jsdelivr.net/npm/gun/gun.js"></script>` e inicializar con `var gun = Gun()`.
 
-Then each time the user submits a new name `$('form').on` we update the GUN node with an object `{ name: input.val() }` that we `put` on the key `'hello'` with `gun.get('hello').put(...)`.
+Luego, cada vez que el usuario envía un nuevo nombre `$('form').on` Actualizamos el nodo GUN con un objeto `{ name: input.val() }` que nosotros `put` en la llave `'hello'` con `gun.get('hello').put(...)`.
 
 Finally, by using `gun.get('hello').on(...)` we get realtime updates each time the `'hello'` node changes, so we can display it in the `h1`.
 
