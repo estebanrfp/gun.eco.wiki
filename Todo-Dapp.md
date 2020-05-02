@@ -31,9 +31,9 @@ Comencemos con un poco de HTML básico, para crear una aplicación de lista de t
 ::: {endblock: '2'} :::
 ```
 
- > This code editor is interactive! Change it, and it live updates the app.
+ > Este editor de código es interactivo! Cámbielo y actualiza la aplicación en vivo.
 
-First, we need to include [GUN](https://gun.eco/), [SEA](https://gun.eco/docs/SEA), and the WebRTC adapter right above the closing `</body>` tag! (Plus some jQuery, but you could use React/Vue/etc.)
+Primero, necesitamos incluir [GUN](https://gun.eco/), [SEA](https://gun.eco/docs/SEA), y el adaptador WebRTC justo encima del cierre de la etiqueta`</body>`! (Más algunos jQuery, pero podrías usar React/Vue/etc.)
 
 ```html
     <script src="https://cdn.jsdelivr.net/npm/gun/examples/jquery.js"></script>
@@ -45,13 +45,13 @@ First, we need to include [GUN](https://gun.eco/), [SEA](https://gun.eco/docs/SE
     </script>
 ```
 
-(Add this code to the above interactive editor!)
+(Agregue este código al editor interactivo anterior!)
 
-### But CDNs are dangerous!
+### Pero los CDN son peligrosos!
 
-For security purposes, we recommend you include these dependencies with your app, rather than trusting a public CDN. (Although we do love jsDelivr! It is free, open source, and give us download stats!)
+Por motivos de seguridad, le recomendamos que incluya estas dependencias con su aplicación, en lugar de confiar en una CDN pública. (¡Aunque amamos jsDelivr! ¡Es gratis, de código abierto y nos da estadísticas de descarga!)
 
-> Pro tip: If all your dependencies are local, your app can work offline-first! And then GUN will sync when it comes back online.
+> Consejo: si todas tus dependencias son locales, tu aplicación puede funcionar offline-first! entonces GUN se sincronizará cuando vuelva a estar en línea.
 
 ### What about require, import, etc.?
 
