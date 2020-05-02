@@ -95,19 +95,19 @@ Lo primero que queremos hacer es inicializar GUN y conectarnos con otros pares e
     var gun = Gun(['http://localhost:8765/gun', 'https://gunjs.herokuapp.com/gun']);
 ```
 
-### Aren't those servers? I thought GUN was P2P!
+### ¿No son esos servidores? ¡Pensé que GUN era P2P!
 
-Browsers (and internet firewalls) and even WebRTC, for legacy security reasons, won't let you directly connect to other machines unless they have a publicly accessible IP address (your `localhost` might! If you have an IPv6 address and no firewall). To get around this, WebRTC uses public "signaling servers" to coordinate where non-IPv6 peers (like a browser) are, and **then** attempts to establish a P2P connection if possible.
+Los navegadores (y los cortafuegos de Internet) e incluso WebRTC, por razones de seguridad heredadas, no le permitirán conectarse directamente a otras máquinas a menos que tengan una dirección IP accesible públicamente (¡su 'localhost' podría! Si tiene una dirección IPv6 y no tiene cortafuegos) . Para evitar esto, WebRTC usa "servidores de señalización" públicos para coordinar dónde están los pares que no son IPv6 (como un navegador), y ** luego ** intenta establecer una conexión P2P si es posible.
 
-So to answer the question, yes - GUN is P2P but the internet is not, it is broken and we're working on fixing that with [AXE](http://axe.eco/).
+Entonces, para responder la pregunta, sí: GUN es P2P pero Internet no, está roto y estamos trabajando para solucionarlo con [AXE](http://axe.eco/).
 
-### How do peers discover each other?
+### ¿Cómo se descubren los pares?
 
-GUN makes things better via "relay peers". They automatically run a "signaling server" inside of them, but can also be fully decentralized. They have no centralized logic, and even if peers fail to establish a WebRTC connection, they can then use a [DAM](./DAM) (Daisy-chain Ad-hoc Mesh-network) networking algorithm to relay messages between peers that are not directly connected. They are easy to run, require no maintenance, and can be deployed in 1 click:
+GUN mejora las cosas a través de "pares de retransmisión". Ejecutan automáticamente un "servidor de señalización" dentro de ellos, pero también se pueden descentralizar por completo. No tienen una lógica centralizada, e incluso si sus pares no pueden establecer una conexión WebRTC, pueden usar un [DAM](./DAM) (Daisy-chain Ad-hoc Mesh-network) algoritmo de red para transmitir mensajes entre pares que no están directamente conectados. Son fáciles de ejecutar, no requieren mantenimiento y se pueden implementar en 1 clic:
 
 [![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/amark/gun)
 
-> Note: Soon, they'll form into an automatic DHT with AXE! If you do not want your peer to be listed, you'll need to disable the DHT feature.
+> Nota: ¡Pronto, se formarán en un DHT automático con AXE! Si no desea que su par aparezca en la lista, deberá deshabilitar la función DHT.
  
 You can also run one on your local machine, which is great for dev purposes, right from the terminal: (check out the [README](https://github.com/amark/gun) if you have any problems with the command, or for other ways to deploy relay peers - like with Docker, Now, etc.)
 
