@@ -41,12 +41,12 @@ Primero cargamos GUN con `<script src="https://cdn.jsdelivr.net/npm/gun/gun.js">
 
 Luego, cada vez que el usuario envía un nuevo nombre `$('form').on` Actualizamos el nodo GUN con un objeto `{ name: input.val() }` que nosotros `put` en la llave `'hello'` con `gun.get('hello').put(...)`.
 
-Finally, by using `gun.get('hello').on(...)` we get realtime updates each time the `'hello'` node changes, so we can display it in the `h1`.
+Finalmente, usando `gun.get('hello').on(...)` obtenemos actualizaciones en tiempo real cada vez que el nodo `'hello'` cambie, para que podamos mostrarlo en el `h1`.
 
-Notice that when we refresh the page `gun.get('hello').on(...)` is called automatically because GUN knows there is data already existing on the `'hello'` node.
+Tenga en cuenta que cuando actualizamos la página `gun.get('hello').on(...)` se llama automáticamente porque GUN sabe que ya hay datos en el nodo `'hello'`.
 
-### Next up?
+### Siguiente?
 
- - Figure out how to best use this documentation system in [the next step](Next-Steps).
- - Watch the 2 minute [Crash Course](Crash-Course)?.
- - Hands-on learn answers to all your questions in [THE INTERACTIVE TUTORIAL](Todo-Dapp)!
+ - Descubra cómo utilizar mejor este sistema de documentación en [el siguiente paso](Next-Steps).
+ - Mira los 2 minutos [Crash Course](Crash-Course)?.
+ - Aprenda respuestas prácticas a todas sus preguntas en [EL TUTORIAL INTERACTIVO](Todo-Dapp)!
