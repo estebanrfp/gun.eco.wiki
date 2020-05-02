@@ -62,12 +62,12 @@ Le recomendamos que consulte el valor predeterminado [HTTP(S) de ejemplo](https:
 
 ### Next up?
 
- - Try out the [Hello World](Hello-World).
- - Watch the 2 minute [Crash Course](Crash-Course)?
- - Hands-on learn answers to all your questions in [THE INTERACTIVE TUTORIAL](Todo-Dapp)!
+ - Prueba [Hello World](Hello-World).
+ - Mira los 2 minutos [Crash Course](Crash-Course)?
+ - Aprenda respuestas prácticas a todas sus preguntas en [EL TUTORIAL INTERACTIVO](Todo-Dapp)!
 
-#### Note for ECMA Modules
+#### Nota para módulos ECMA
 
-In Node 12, if you use the --experimental-modules flag, you can use 
+En Node 12, si usas el --experimental-modules flag, puedes usar 
 Import Gun from './node_modules/gun/lib/server.js'
-and that will do the trick for those of us who want to use ESM modules
+y eso hará el truco para aquellos de nosotros que queremos usar ESM modules
