@@ -47,18 +47,18 @@ Luego agregue esto a su código de servidor:
 var Gun = require('gun');
 ```
 
-> Note: GUN comes with many default NodeJS adapters for storage and networking. If you do not want these, just do `require('gun/gun')` instead.
+> Nota: GUN viene con muchos adaptadores NodeJS predeterminados para almacenamiento y redes. Si no quieres esto, entonces `require('gun/gun')` en su lugar.
 
 ### Server
 
-If you want to actually install GUN to a server, you need to pass it an HTTP instance:
+Si realmente desea instalar GUN en un servidor, debe pasarle una instancia HTTP:
 
 ```javascript
 var server = require('http').createServer().listen(8080);
 var gun = Gun({web: server});
 ```
 
-We recommend you check out the default [HTTP(S) example](https://github.com/amark/gun/blob/master/examples/http.js), or the **Express** and **Hapi** ones in the same folder.
+Le recomendamos que consulte el valor predeterminado [HTTP(S) de ejemplo](https://github.com/amark/gun/blob/master/examples/http.js), o de **Express** y **Hapi** los de la misma carpeta.
 
 ### Next up?
 
