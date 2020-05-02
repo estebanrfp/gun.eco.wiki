@@ -53,13 +53,13 @@ Por motivos de seguridad, le recomendamos que incluya estas dependencias con su 
 
 > Consejo: si todas tus dependencias son locales, tu aplicación puede funcionar offline-first! entonces GUN se sincronizará cuando vuelva a estar en línea.
 
-### What about require, import, etc.?
+### Qué sucede con require, import, etc.?
 
-What about `require` and minified bundles? Yupe, you can do that too! Just follow the [instructions](./Installation). For sake of simplicity and accessibility, this article uses the most-common-denominator of tools. Any developer with advanced experience should be able to easily follow along and independently switch from plain script tags into ES6 syntax. However, any developer that does not understand how script tags work, needs to re-learn the basics.
+Qué sucede con `require` y minificado bundles? Yupe, puede hacerlo también! Solo sigue las [instrucciones](./Installation). Por simplicidad y accesibilidad, este artículo usa el most-common-denominator de herramientas. Cualquier desarrollador con experiencia avanzada debería poder seguir fácilmente y cambiar de forma independiente las etiquetas de script simple a la sintaxis ES6. Sin embargo, cualquier desarrollador que no entienda cómo funcionan las etiquetas de script debe volver a aprender los conceptos básicos.
 
-### What is RTC, SEA, etc.?
+### Que es RTC, SEA, etc.?
 
-GUN is a graph database. SEA is a [cryptographic](https://gun.eco/explainers/data/security.html) security library for GUN, and WebRTC enables P2P connections to other browsers. GUN is designed to be modular and has many layers. For a high level view of the ecosystem, check out the main [readme](https://github.com/amark/gun). But we'll learn more about these things in the next steps.
+GUN es una base de datos gráfica. SEA es una biblioteca [criptográfica](https://gun.eco/explainers/data/security.html) para GUN, y WebRTC permite conexiones P2P a otros navegadores. GUN está diseñado para ser modular y tiene muchas capas. Para una vista de alto nivel del ecosistema, mira el archivo principal[léame](https://github.com/amark/gun). Pero aprenderemos más sobre estas cosas en los próximos pasos.
 
 ::: {nextstepcompare: 'start'} :::
 ```
@@ -89,7 +89,7 @@ GUN is a graph database. SEA is a [cryptographic](https://gun.eco/explainers/dat
 ::: {insertblock: '4'} :::
 ```
 
-The first thing we want to do is initialize GUN and connect to other peers in a network. To start, let's connect to 2 peers, one in your local network (which we will show you how to setup later), and one in a public network. Add this line to the app, replacing the comment:
+Lo primero que queremos hacer es inicializar GUN y conectarnos con otros pares en una red. Para comenzar, conectemos a 2 pares, uno en su red local (que le mostraremos cómo configurarlo más adelante) y uno en una red pública. Agregue esta línea a la aplicación, reemplazando el comentario:
 
 ```javascript
     var gun = Gun(['http://localhost:8765/gun', 'https://gunjs.herokuapp.com/gun']);
