@@ -17,7 +17,7 @@ Lo más fácil es agregar GUN a tu HTML:
 
 ### Require
 
-Assuming you are using something like **Webpack** or **Browserify**, first follow the [npm](#node) install, then add this to your browser code:
+Suponiendo que está usando algo como **Webpack** or **Browserify**, primero sigue el [npm](#node) install, luego agregue esto a su código de navegador:
 
 ```javascript
 var Gun = require('gun/gun');
@@ -25,23 +25,23 @@ var Gun = require('gun/gun');
 
 ### Import
 
-Same as with `require`, but using the latest ES6 syntax:
+Igual que con `require`, pero usando la última sintaxis de ES6:
 
 ```javascript
 import Gun from 'gun/gun'
 ```
 
-> Note: For now, even though you import it, GUN is still defined and used as a global variable.
+> Nota: por ahora, aunque lo importe, GUN todavía está definido y se usa como una variable global.
 
 ## Node
 
-First you need to install GUN with NPM or Yarn via the command line:
+Primero necesita instalar GUN con NPM o Yarn a través de la línea de comando:
 
-$`npm install gun` or $`yarn add gun`
+$`npm install gun` o $`yarn add gun`
 
-> **Note:** If you don't have [node](http://nodejs.org/) or [npm](https://www.npmjs.com/) installed, [read this](https://docs.npmjs.com/getting-started/installing-node).
+> **Note:** Si no tienes [node](http://nodejs.org/) o [npm](https://www.npmjs.com/) instalado, [lee esto](https://docs.npmjs.com/getting-started/installing-node).
 
-Then add this to your server code:
+Luego agregue esto a su código de servidor:
 
 ```javascript
 var Gun = require('gun');
