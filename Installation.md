@@ -1,12 +1,12 @@
-GUN can be used in both browsers and servers. We have made it easy to install in many different environments.
+GUN se puede usar tanto en navegadores como en servidores. Hemos facilitado la instalación en muchos entornos diferentes.
 
-## Browser
+## Navegador
 
-There are a couple choices:
+Hay un par de opciones:
 
 ### Script Tag
 
-The easiest is to just add GUN into your HTML:
+Lo más fácil es agregar GUN a tu HTML:
 
 ```html
 <script src="https://cdn.jsdelivr.net/npm/gun/gun.js"></script>
