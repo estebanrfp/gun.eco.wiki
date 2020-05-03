@@ -109,8 +109,7 @@ GUN mejora las cosas a través de "pares de retransmisión". Ejecutan automátic
 
 > Nota: ¡Pronto, se formarán en un DHT automático con AXE! Si no desea que su par aparezca en la lista, deberá deshabilitar la función DHT.
  
-You can also run one on your local machine, which is great for dev purposes, right from the terminal: (check out the [README](https://github.com/amark/gun) if you have any problems with the command, or for other ways to deploy relay peers - like with Docker, Now, etc.)
-
+También puede ejecutar uno en su máquina local, lo cual es excelente para fines de desarrollo, directamente desde la terminal: (consulte el [LÉAME] (https://github.com/amark/gun) si tiene algún problema con el comando, o para otras formas de implementar pares de retransmisión, como Docker, Now, etc.)
 $`npm install gun && cd node_modules/gun && npm start`
 
 Or here is a **crazy 1-liner** for running a node peer: (We don't recommend you do this though, check the [HTTP example for a better documentation reference](https://github.com/amark/gun/blob/master/examples/http.js).)
