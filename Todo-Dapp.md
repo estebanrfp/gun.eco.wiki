@@ -112,7 +112,7 @@ GUN mejora las cosas a través de "pares de retransmisión". Ejecutan automátic
 También puede ejecutar uno en su máquina local, lo cual es excelente para fines de desarrollo, directamente desde la terminal: (consulte el [LÉAME] (https://github.com/amark/gun) si tiene algún problema con el comando, o para otras formas de implementar pares de retransmisión, como Docker, Now, etc.)
 $`npm install gun && cd node_modules/gun && npm start`
 
-Or here is a **crazy 1-liner** for running a node peer: (We don't recommend you do this though, check the [HTTP example for a better documentation reference](https://github.com/amark/gun/blob/master/examples/http.js).)
+O aquí hay un **crazy 1-liner** para ejecutar un nodo igual: (Sin embargo, no le recomendamos que haga esto, consulte el [Ejemplo de HTTP para una mejor referencia de documentación](https://github.com/amark/gun/blob/master/examples/http.js).)
 
 ```javascript
 gun = (Gun = require('gun'))({web: require('http').createServer(Gun.serve(__dirname)).listen(8765) })
