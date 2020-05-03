@@ -291,17 +291,17 @@ Finalmente, agregue esto en lugar de `/* 3 */`, esto manejará el evento de inic
 ::: {insertblock: '4'} :::
 ```
 
-Actually, there is nothing to deploy! Your dApp should work the same if you use it here, save it as a local HTML file, host it on GitHub pages or a CDN, or deploy it with your relay peer to Heroku or another cloud!
+En realidad, ¡no hay nada que desplegar! ¡Su dApp debería funcionar igual si la usa aquí, la guarda como un archivo HTML local, la aloja en páginas de GitHub o un CDN, o la implementa con su par de retransmisión en Heroku u otra nube!
 
-For sake of simplicity, let's "deploy" it by copying it to CodePen using the "Edit on Codepen" button on the top right of the editor. Once it loads on CodePen, click "save" (as anonymous) there, now you'll have a shareable URL with your dApp in it - send it to mom, Bob, or me!
+En aras de la simplicidad, "implementemos" copiándolo en CodePen usando el botón "Editar en Codepen" en la parte superior derecha del editor. Una vez que se cargue en CodePen, haga clic en "guardar" (como anónimo) allí, ahora tendrá una URL para compartir con su dApp, ¡envíela a mamá, Bob o a mí!
 
-Then, try logging into both *this* preview and the CodePen preview with `testing` as a username and `testing123` as the password. **Leave a review of this tutorial as an item in the todo list**! And you should see both dApps load and sync people's comments!
+Luego, intente iniciar sesión tanto en *esta* vista previa como en la vista previa de CodePen con `testing` como nombre de usuario y `testing123` como contraseña. **¡Deja una reseña de este tutorial como un elemento en la lista de tareas pendientes**! ¡Y debería ver que dApps carga y sincroniza los comentarios de las personas!
 
-If something is no longer working, it means somebody probably trashed the account (please do not do that) and it may be impossible to log into it (check for errors in the console). If you notice this happening, **please [tell us on the chatroom](https://gitter.im/amark/gun)** so we can fix it.
+Si algo ya no funciona, significa que probablemente alguien haya tirado la cuenta a la basura (no lo haga) y puede ser imposible iniciar sesión (verifique si hay errores en la consola). Si nota que esto sucede, **por favor [cuéntenos en la sala de chat](https://gitter.im/amark/gun)** para que podamos solucionarlo.
 
-Now **you** can use this as a template to build the dApp of your dreams! Or check out [D.Tube](http://D.Tube) and [notabug.io](http://notabug.io), P2P alternatives to YouTube and Reddit, both built with GUN. Definitely say hi on the chatroom and let us know about what you are building!
+¡Ahora **usted** puede usar esto como una plantilla para construir el dApp de sus sueños! O echa un vistazo [D.Tube](http://D.Tube) y [notabug.io](http://notabug.io), P2P alternativas a YouTube y Reddit, ambos construidos con GUN. ¡Definitivamente saluda en la sala de chat y cuéntanos lo que estás construyendo!
 
- ~ The End!
+ ~ fin!
 
 ### But wait, what if I want items private, have permissions, or have an ACL?
 
