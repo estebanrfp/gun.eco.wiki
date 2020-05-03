@@ -60,7 +60,7 @@ var gun = Gun({web: server});
 
 Le recomendamos que consulte el valor predeterminado [HTTP(S) de ejemplo](https://github.com/amark/gun/blob/master/examples/http.js), o de **Express** y **Hapi** los de la misma carpeta.
 
-### Next up?
+### Siguiente?
 
  - Prueba [Hello World](Hello-World).
  - Mira los 2 minutos [Crash Course](Crash-Course)?
