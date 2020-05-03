@@ -173,13 +173,13 @@ Como apropiadamente nombrado, instanciamos un `user` [chain](./Functional-Reacti
 
 Correcto. Así que tenga cuidado, **los nombres de usuario no son únicos** en SEA (sin embargo, los inicios de sesión seguirán funcionando), y SEA **no** genera claves basadas en contraseñas. Para obtener más información sobre cómo funciona esto, consulte la serie de explicadores animados [Criptografía de dibujos animados](https://gun.eco/explainers/data/security.html) animadas de 1 minuto.
 
-### What happens if a user forgets their password?
+### ¿Qué sucede si un usuario olvida su contraseña?
 
-Passwords [can be reset](./FAQ#how-can-i-change-a-user-password) (without a server), but need a UI/UX around it - before adding that, yes, if your user forgets their password, their account won't be able to be recovered. So **be warned**, and prepare for this early! An optimal solution for social (not banking), would be to do a 3-factor "friend" recovery.
+Contraseñas [se puede restablecer](./FAQ#how-can-i-change-a-user-password) (sin un servidor), pero necesita una UI/UX alrededor - antes de agregar eso, sí, Si su usuario olvida su contraseña, su cuenta no podrá recuperarse. Así que **ten cuidado**, ¡y prepárate para esto temprano! Una solución óptima para las redes sociales (no bancarias) sería hacer una recuperación de "amigo" de 3 factores.
 
-### Isn't it dangerous for passwords and keys to be in JS?
+### ¿No es peligroso que las contraseñas y las claves estén en JS?
 
-Yes, if you aren't careful, your user's password (or worse, their private keys) could be stolen by XSS or other attacks. So **be warned**, and encourage users to use [MetaMask](https://metamask.io/) with the SEA plugins! This will keep passwords and keys in the browser, not in the app.
+Sí, si no tiene cuidado, XSS u otros ataques podrían robar la contraseña de su usuario (o peor aún, sus claves privadas). ¡Así que **tenga cuidado**, y aliente a los usuarios a usar [MetaMask](https://metamask.io/) con los complementos de SEA! Esto mantendrá contraseñas y claves en el navegador, no en la aplicación.
 
 ::: {nextstepcompare: 'start'} :::
 ```
@@ -205,13 +205,13 @@ Yes, if you aren't careful, your user's password (or worse, their private keys) 
 ::: {insertblock: '4'} :::
 ```
 
-Now we can finally build the todo logic! There are 3 things we want to achieve:
+¡Ahora por fin podemos construir la lógica de todo! Hay 3 cosas que queremos lograr:
 
-1. When the user adds an item, save and sync it with GUN.
-2. Update the UI.
-3. Change the UI upon logging out or into the app.
+1. Cuando el usuario agrega un elemento, guárdelo y sincronícelo con GUN.
+2. Actualiza la interfaz de usuario.
+3. Cambie la interfaz de usuario al cerrar sesión o en la aplicación.
 
-So first up, we need to handle the item form's submission. Replace `/* 1 */` with this:
+En primer lugar, debemos manejar el envío del formulario del artículo. Reemplazar `/* 1 */` con este:
 
 ```javascript
 ::: {startblock: '8'} :::
@@ -224,11 +224,11 @@ So first up, we need to handle the item form's submission. Replace `/* 1 */` wit
 ::: {endblock: '8'} :::
 ```
 
-`user.is` will be falsy if the user is not logged in. You could use this to then redirect users to a login screen.
+`user.is` será falso si el usuario no ha iniciado sesión. Puede usar esto para luego redirigir a los usuarios a una pantalla de inicio de sesión.
 
-If we are logged in, then `user.get('said').set(data)` adds an item to a table inside the `'said'` document on the `user` graph. Yupe, GUN can easily handle multi-model, key/value, and all! See the [Crash Course](./Crash-Course) for more examples.
+Si hemos iniciado sesión, entonces `user.get('said').set(data)` agrega un elemento a una tabla dentro del `'said'` documento en el gráfico `user`. ¡Yupe, GUN puede manejar fácilmente modelos múltiples, clave/valor y todo! Consulte el [Curso intensivo](./Crash-Course) para obtener más ejemplos.
 
-Now, we want these items to actually display in the UI. So paste this jQuery juice into `/* 2 */`:
+Ahora, queremos que estos elementos se muestren realmente en la interfaz de usuario. Entonces pegue este jQuery juice en `/* 2 */`:
 
 ```javascript
 ::: {startblock: '9'} :::
@@ -239,9 +239,9 @@ Now, we want these items to actually display in the UI. So paste this jQuery jui
 ::: {endblock: '9'} :::
 ```
 
-If you want to know how it works, read our HTML/JS [beginner's guide](./Learn-Code).
+Si quieres saber cómo funciona, lee nuestro HTML/JS [Guía para principiantes](./Learn-Code).
 
-Finally, add this in place of `/* 3 */`, this will handle the login event:
+Finalmente, agregue esto en lugar de `/* 3 */`, esto manejará el evento de inicio de sesión:
 
 ```javascript
 ::: {startblock: '10'} :::
@@ -252,9 +252,8 @@ Finally, add this in place of `/* 3 */`, this will handle the login event:
 ::: {endblock: '10'} :::
 ```
 
-[SEA](./SEA) calls the `'auth'` event when the user successfully logs in. This can be used to trigger a UI change, like hiding the login form.
-
-> Note: Add a **remember me** feature, to stay automatically logged in, with `user.recall({sessionStorage: true})`!
+[SEA](./SEA) llama al evento `'auth' cuando el usuario inicia sesión con éxito. Esto se puede usar para activar un cambio de UI, como ocultar el formulario de inicio de sesión.
+> Nota: ¡Agregue una función **recordarme**, para permanecer conectado automáticamente, con `user.recall ({sessionStorage: true})`!
 
 `user.get('said').map().once(UI)` is actually one of the more complex commands in GUN, even if it looks simple. It performs a graph search across peers in the network, as follows:
 
