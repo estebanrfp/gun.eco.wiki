@@ -118,13 +118,13 @@ O aquí hay un **crazy 1-liner** para ejecutar un nodo igual: (Sin embargo, no l
 gun = (Gun = require('gun'))({web: require('http').createServer(Gun.serve(__dirname)).listen(8765) })
 ```
 
-### Where does data get stored?
+### ¿Dónde se almacenan los datos?
 
-Unlike Bitcoin which has to store all data on all peers, GUN can have any peer store any (or all) data. What they actually store is usually decided by what data the peer is subscribed to (we'll cover this in the next sections). Relay peers, however, will try to opt into "relay peer" mode and store everything (if they can).
+A diferencia de Bitcoin, que tiene que almacenar todos los datos en todos los pares, GUN puede hacer que cualquier compañero almacene cualquier (o todos) datos. Lo que realmente almacenan generalmente se decide según a qué datos está suscrito el par (lo veremos en las siguientes secciones). Sin embargo, los pares de retransmisión intentarán optar por el modo de "par de retransmisión" y almacenar todo (si pueden).
 
-In browsers, data will get stored in `localStorage` by default, but an `indexedDB` adapter also exists using RAD (our Radix storage engine).
+En los navegadores, los datos se almacenarán en `localStorage` de forma predeterminada, pero también existe un adaptador` indexedDB` utilizando RAD (nuestro motor de almacenamiento Radix).
 
-In node, RAD will by default dump to disk with `fs`, but plugins for AWS S3 and other storage systems are also available.
+En el nodo, RAD volcará por defecto en el disco con `fs`, pero los complementos para AWS S3 y otros sistemas de almacenamiento también están disponibles.
 
 ::: {nextstepcompare: 'start'} :::
 ```
@@ -146,9 +146,9 @@ In node, RAD will by default dump to disk with `fs`, but plugins for AWS S3 and 
 ::: {insertblock: '4'} :::
 ```
 
-It is important to note that *peer topology* (what machines you are connected to in a network) has nothing to do with *user or data security*. You might be connected to Alice and Bob, but be syncing data about Carl and Dave in a perfectly secure manner. As such, GUN has a [User](./User) system built on the cryptographic primitives of [SEA](./SEA).
+Es importante tener en cuenta que *la topología de pares* (a qué máquinas está conectado en una red) no tiene nada que ver con *la seguridad del usuario o de los datos*. Puede que estés conectado con Alice y Bob, pero estarás sincronizando datos sobre Carl y Dave de una manera perfectamente segura. Como tal, GUN tiene un [User](./User) sistema construido sobre las primitivas criptográficas de [SEA](./SEA).
 
-We now need to add some code to handle user registration and login:
+Ahora necesitamos agregar algún código para manejar el registro de usuario y el inicio de sesión:
 
 ```javascript
 ::: {startblock: '6'} :::
@@ -165,13 +165,13 @@ We now need to add some code to handle user registration and login:
 ::: {endblock: '6'} :::
 ```
 
-> Note: You'll need to also click "sign in" after clicking "sign up" as it doesn't auto-login.
+> Nota: También deberá hacer clic en "iniciar sesión" después de hacer clic en "registrarse", ya que no se inicia sesión automáticamente.
 
-As appropriately named, we instantiate a `user` [chain](./Functional-Reactive-Programming) off of `gun`, and use that chain context to do further user related operations. Like registering a new user with `.create` or logging in with `.auth` by passing it the HTML form's input values via jQuery (or whatever UI framework you choose).
+Como apropiadamente nombrado, instanciamos un `user` [chain](./Functional-Reactive-Programming) fuera de `gun`, y usar ese contexto de cadena para realizar más operaciones relacionadas con el usuario. Como registrar un nuevo usuario con `.create` o iniciar sesión con `.auth` pasándole los valores de entrada del formulario HTML a través de jQuery (o cualquier framework de UI que elija).
 
-### But usernames and passwords aren't unique or secure!
+### Pero los nombres de usuario y las contraseñas no son únicos ni seguros!
 
-Correct. So be warned, **usernames are not unique** in SEA (yet logins will still work), and SEA does **not** generate keys based on passwords. To learn more about how this works, check out the 1 minute animated [Cartoon Cryptography](https://gun.eco/explainers/data/security.html) explainers series.
+Correcto. Así que tenga cuidado, **los nombres de usuario no son únicos** en SEA (sin embargo, los inicios de sesión seguirán funcionando), y SEA **no** genera claves basadas en contraseñas. Para obtener más información sobre cómo funciona esto, consulte la serie de explicadores animados [Criptografía de dibujos animados](https://gun.eco/explainers/data/security.html) animadas de 1 minuto.
 
 ### What happens if a user forgets their password?
 
