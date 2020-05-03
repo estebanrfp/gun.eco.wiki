@@ -4,7 +4,7 @@ GUN se puede usar tanto en navegadores como en servidores. Hemos facilitado la i
 
 Hay un par de opciones:
 
-### Script Tag
+### Etiqueta script
 
 Lo más fácil es agregar GUN a tu HTML:
 
