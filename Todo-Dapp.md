@@ -255,17 +255,17 @@ Finalmente, agregue esto en lugar de `/* 3 */`, esto manejará el evento de inic
 [SEA](./SEA) llama al evento `'auth' cuando el usuario inicia sesión con éxito. Esto se puede usar para activar un cambio de UI, como ocultar el formulario de inicio de sesión.
 > Nota: ¡Agregue una función **recordarme**, para permanecer conectado automáticamente, con `user.recall ({sessionStorage: true})`!
 
-`user.get('said').map().once(UI)` is actually one of the more complex commands in GUN, even if it looks simple. It performs a graph search across peers in the network, as follows:
+`user.get('said').map().once(UI)` es en realidad uno de los comandos más complejos en GUN, incluso si parece simple. Realiza una búsqueda gráfica entre pares en la red, de la siguiente manera:
 
- - Traverse into the `'said'` property from the `user` node as the starting point in a graph.
- - Since what the user said is actually a table of items, we will want to grab each item in it with [`.map`](./API#map).
- - Map is a streaming method that can transform, filter, reduce, etc. data, or simply "get each item" if no function is provided.
- - [`.once`](./API#once) gets called with each item *once*, in contrast to [`.on`](./API#on) which gets called many times with realtime updates.
- - When items are added to the table in the future, `.map` will still fire a `.once` with the new item.
+ - Recorre la propiedad `'said' desde el nodo `user` como punto de partida en un gráfico
+ - Como lo que el usuario dijo es en realidad una tabla de elementos, querremos tomar cada elemento en él con [`.map`](./API#map).
+ - Map es un método de transmisión que puede transformar, filtrar, reducir, etc. datos, o simplemente "obtener cada elemento" si no se proporciona ninguna función.
+ - [`.once`](./API#once) se llama con cada elemento *once*, en contraste con [`.on`](./API#on) que se llama muchas veces con actualizaciones en tiempo real.
+ - Cuando se agregan elementos a la tabla en el futuro, `.map` seguirá disparando un `.once` con el nuevo elemento.
 
-And that is it! The UI function will handle adding it into the HTML upon the form submission. But even cooler, it will also automatically sync it in realtime to other peers in the network using the dApp. Yet nobody can edit your items unless they login with the same username and password! Everything is cryptographically secure, and even works offline-first.
+¡Y eso es todo! La función UI se encargará de agregarlo al HTML al enviar el formulario. Pero aún más genial, también lo sincronizará automáticamente en tiempo real con otros pares en la red usando el dApp. ¡Sin embargo, nadie puede editar sus artículos a menos que inicien sesión con el mismo nombre de usuario y contraseña! Todo es criptográficamente seguro e incluso funciona. offline-first.
 
-All in about 50 lines of HTML and JS! In the next section, we'll deploy your dApp for testing.
+¡Todo en aproximadamente 50 líneas de HTML y JS! En la siguiente sección, implementaremos su dApp para realizar pruebas.
 
 ::: {nextstepcompare: 'start'} :::
 ```
