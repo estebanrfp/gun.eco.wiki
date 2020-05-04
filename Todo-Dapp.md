@@ -303,26 +303,26 @@ Si algo ya no funciona, significa que probablemente alguien haya tirado la cuent
 
  ~ fin!
 
-### But wait, what if I want items private, have permissions, or have an ACL?
+### Pero espere, ¿qué pasa si quiero artículos privados, tengo permisos o tengo una ACL?
 
-Yupe, that is possible too! We'll be adding a [`user`](./User) method for it, but for now you'll need to use [SEA](./SEA) directly. Here is a [video demo](https://youtu.be/ZiELAFqNSLQ) of it working in action, 1:1 or even in [groups](https://gun.eco/explainers/data/private.html)!
+¡Yupe, eso también es posible! Agregaremos un método [`user`](./User) para ello, pero por ahora necesitará usar [SEA](./SEA) directamente. Aquí hay una [video demo](https://youtu.be/ZiELAFqNSLQ) trabajando en acción, 1: 1 o incluso en [groups](https://gun.eco/explainers/data/private.html) !
 
-### How can I search for other users or find things?
+### ¿Cómo puedo buscar a otros usuarios o encontrar cosas?
 
-It is unsafe to use usernames as links, instead you will want to use the user's public keys as their unique account name. Just like `gun.user()` gives you the context for your logged in user, doing `gun.user(pubKey)` will give you a chain context for that user.
+No es seguro usar nombres de usuario como enlaces, en su lugar querrá usar las claves públicas del usuario como su nombre de cuenta único. Al igual que `gun.user()` le da el contexto para su usuario conectado, hacer `gun.user(pubKey)` le dará un contexto de cadena para ese usuario.
 
-Better yet, our [Identifi](https://github.com/identifi/identifi-lib) system lets you search and verify usernames, or index just about anything - built by Bitcoin's second ever developer, Martti Malmi!
+Mejor aún, nuestro sistema [Identifi](https://github.com/identifi/identifi-lib) le permite buscar y verificar nombres de usuario, o indexar casi cualquier cosa, ¡construido por el segundo desarrollador de Bitcoin, Martti Malmi!
 
-### Does this work for collaborative apps, where multiple users edit the same object?
+### ¿Funciona para aplicaciones colaborativas, donde varios usuarios editan el mismo objeto?
 
-Yes! Even things like realtime [multiplayer P2P WebVR video games](https://twitter.com/marknadal/status/962013903004684288)!
+¡Si! Incluso cosas como en tiempo real [videojuegos P2P WebVR multijugador](https://twitter.com/marknadal/status/962013903004684288)!
 
-### How do my users pay for things?
+### ¿Cómo pagan mis usuarios por las cosas?
 
-You'll either need to use Bitcoin or wait for [AXE](http://axe.eco).
+Tendrá que usar Bitcoin o esperar [AXE](http://axe.eco).
 
 ### Other questions?
 
- - Need help? Chat with us: https://gitter.im/amark/gun .
- - API questions? http://stackoverflow.com/questions/tagged/gun ?
- - Found a bug? Report at: https://github.com/amark/gun/issues ;
+ - ¿Necesitas ayuda? habla con nosotros: https://gitter.im/amark/gun .
+ - API preguntas? http://stackoverflow.com/questions/tagged/gun ?
+ - Encontrado un error? Informar en: https://github.com/amark/gun/issues ;
