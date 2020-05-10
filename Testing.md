@@ -1,4 +1,4 @@
-```html
+```runkit
 ::: {codepen: 'link', tab1: 'codemirror'} :::
 ::: {editor: 'main'} :::
 ::: {startblock: '1'} :::
