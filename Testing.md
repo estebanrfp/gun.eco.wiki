@@ -1,5 +1,5 @@
 [jsfiddle]urxowd37[/jsfiddle]
-[jsfiddle]pojVXLY[/jsfiddle]
+[codepen]pojVXLY[/codepen]
 
 ```runkit
 ::: {codepen: 'link', tab1: 'codemirror'} :::
