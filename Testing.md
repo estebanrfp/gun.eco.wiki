@@ -1,5 +1,5 @@
-[jsfiddle]
 ```runkit
+[jsfiddle]
 ::: {codepen: 'link', tab1: 'codemirror'} :::
 ::: {editor: 'main'} :::
 ::: {startblock: '1'} :::
@@ -26,5 +26,5 @@
   </body>
 </html>
 ::: {endblock: '2'} :::
-```
 [/jsfiddle]
+```
