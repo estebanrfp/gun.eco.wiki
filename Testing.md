@@ -6,8 +6,7 @@ CODEPEN
 
 MY OWN PREVIEW
 ```testing
-HTMLResult
-EDIT ON
+
 <html>
   <body>
     <h1>Todo</h1>
@@ -31,9 +30,6 @@ EDIT ON
 
 ORIGINAL CODE
 ```html
-::: {codepen: 'link', tab1: 'codemirror'} :::
-::: {editor: 'main'} :::
-::: {startblock: '1'} :::
 <html>
   <body>
     <h1>Todo</h1>
@@ -51,10 +47,5 @@ ORIGINAL CODE
         <input id="say">
         <input id="speak" type="submit" value="speak">
     </form>
-
-::: {endblock: '1'} :::
-::: {startblock: '2'} :::
   </body>
 </html>
-::: {endblock: '2'} :::
-```
