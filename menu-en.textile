@@ -39,31 +39,21 @@
           <li class="active has-sub">
             <a href="/docs/Todo-Dapp">Todo Dapp</a>
             <ul>
-              <li><a href="/docs/Todo-Dapp#but-cdns-are-dangerous">But CDNs are dangerous!</a></li>
-              <li><a href="/docs/Todo-Dapp#what-about-require-import-etc">What about require, import, etc.?</a></li>
-              <li><a href="/docs/Todo-Dapp#what-is-rtc-sea-etc">What is RTC, SEA, etc.?</a></li>
-              <li><a href="/docs/Todo-Dapp#arent-those-servers-i-thought-gun-was-p2p">Aren't those servers? I thought GUN was P2P!</a></li>
-              <li><a href="/docs/Todo-Dapp#how-do-peers-discover-each-other">How do peers discover each other?</a></li>
-              <li><a href="/docs/Todo-Dapp#where-does-data-get-stored">Where does data get stored?!</a></li>
-              <li><a href="/docs/Todo-Dapp#but-usernames-and-passwords-arent-unique-or-secure">But usernames and passwords aren't unique or secure!</a></li>
-              <li><a href="/docs/Todo-Dapp#what-happens-if-a-user-forgets-their-password">What happens if a user forgets their password?</a></li>
-              <li><a href="/docs/Todo-Dapp#isnt-it-dangerous-for-passwords-and-keys-to-be-in-js">Isn't it dangerous for passwords and keys to be in JS?</a></li>
-              <li><a href="/docs/Todo-Dapp#but-wait-what-if-i-want-items-private-have-permissions-or-have-an-acl">But wait, what if I want items private, have permissions, or have an ACL?</a></li>
-              <li><a href="/docs/Todo-Dapp#how-can-i-search-for-other-users-or-find-things">How can I search for other users or find things?</a></li>
-              <li><a href="/docs/Todo-Dapp#does-this-work-for-collaborative-apps-where-multiple-users-edit-the-same-object">Does this work for collaborative apps, where multiple users edit the same object?</a></li>
-              <li><a href="/docs/Todo-Dapp#how-do-my-users-pay-for-things">How do my users pay for things?</a></li>
-              <li><a href="/docs/Todo-Dapp#other-questions">Other questions?</a></li>
+              <li><a href="/docs/Todo-Dapp#step=Peers">Peers!</a></li>
+              <li><a href="/docs/Todo-Dapp#step=Users">Users</a></li>
+              <li><a href="/docs/Todo-Dapp#step=App">App</a></li>
+              <li><a href="/docs/Todo-Dapp#step=Deploy">Deploy</a></li>
             </ul>
           </li>
           <li class="active has-sub">
             <a href="/docs/Learn-Code">Learn to Code</a>
             <ul>
-              <li><a href="#step2">Step 2</a></li>
-              <li><a href="#step3">Step 3</a></li>
-              <li><a href="#step=Peers">Step 4</a></li>
-              <li><a href="#step=Deploy">Step 6</a></li>
-              <li><a href="#step=Thoughts">Step 7</a></li>
-              <li><a href="#step=Thoughts">Step 8</a></li>
+              <li><a href="/docs/Learn-Code#step2">Step 2</a></li>
+              <li><a href="/docs/Learn-Code#step3">Step 3</a></li>
+              <li><a href="/docs/Learn-Code#step=Peers">Step 4</a></li>
+              <li><a href="/docs/Learn-Code#step=Deploy">Step 6</a></li>
+              <li><a href="/docs/Learn-Code#step=Thoughts">Step 7</a></li>
+              <li><a href="/docs/Learn-Code#step=Thoughts">Step 8</a></li>
             </ul>
           </li>
           <li class="active has-sub">
