@@ -39,10 +39,10 @@
           <li class="active has-sub">
             <a href="/docs/Todo-Dapp">Todo Dapp</a>
             <ul>
-              <li><a href="/docs/Todo-Dapp#step=Peers">Peers!</a></li>
-              <li><a href="/docs/Todo-Dapp#step=Users">Users</a></li>
-              <li><a href="/docs/Todo-Dapp#step=App">App</a></li>
-              <li><a href="/docs/Todo-Dapp#step=Deploy">Deploy</a></li>
+              <li><a href="/docs/Todo-Dapp#Peers">Peers!</a></li>
+              <li><a href="/docs/Todo-Dapp#Users">Users</a></li>
+              <li><a href="/docs/Todo-Dapp#App">App</a></li>
+              <li><a href="/docs/Todo-Dapp#Deploy">Deploy</a></li>
             </ul>
           </li>
           <li class="active has-sub">
