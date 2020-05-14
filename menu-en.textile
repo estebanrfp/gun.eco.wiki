@@ -5,26 +5,26 @@
   <li class="active has-sub" var="name">
     <a href="/docs/Introduction">Getting Started</a>
     <ul>
-      <li class="has-sub">
+      <li>
         <a href="/docs/Introduction">Introduction</a>
         <ul>
-          <li><a href="#offline-first">Offline-First</a></li>
-          <li><a href="#distributed">Distributed</a></li>
+          <li><a href="/docs/Introduction#offline-first">Offline-First</a></li>
+          <li><a href="/docs/Introduction#distributed">Distributed</a></li>
         </ul>
       </li>
-      <li class="has-sub">
+      <li>
         <a href="/docs/Installation">Installation</a>
         <ul>
-          <li><a href="#browser">Browser</a></li>
-          <li><a href="#node">Node</a></li>
+          <li><a href="/docs/Installation#browser">Browser</a></li>
+          <li><a href="/docs/Installation#node">Node</a></li>
         </ul>
       </li>
       <li><a href="/docs/Hello-World">Hello World</a></li>
-      <li class="has-sub">
+      <li>
         <a href="/docs/Next-Steps">Next Steps</a>
         <ul>
-          <li><a href="#application-developers">Application Developers</a></li>
-          <li><a href="#software-architects">Software Architects</a></li>
+          <li><a href="/docs/Next-Steps#application-developers">Application Developers</a></li>
+          <li><a href="/docs/Next-Steps#software-architects">Software Architects</a></li>
         </ul>
       </li>
       <li><a href="/docs/Crash-Course">Crash Course</a></li>
@@ -39,65 +39,74 @@
           <li class="active has-sub">
             <a href="/docs/Todo-Dapp">Todo Dapp</a>
             <ul>
-              <li><a href="#but-cdns-are-dangerous">But CDNs are dangerous!</a></li>
-              <li><a href="#what-about-require-import-etc">What about require, import, etc.?</a></li>
-              <li><a href="#what-is-rtc-sea-etc">What is RTC, SEA, etc.?</a></li>
-              <li><a href="#arent-those-servers-i-thought-gun-was-p2p">Aren't those servers? I thought GUN was P2P!</a></li>
-              <li><a href="#how-do-peers-discover-each-other">How do peers discover each other?</a></li>
-              <li><a href="#where-does-data-get-stored">Where does data get stored?!</a></li>
-              <li><a href="#but-usernames-and-passwords-arent-unique-or-secure">But usernames and passwords aren't unique or secure!</a></li>
-              <li><a href="#what-happens-if-a-user-forgets-their-password">What happens if a user forgets their password?</a></li>
-              <li><a href="#isnt-it-dangerous-for-passwords-and-keys-to-be-in-js">Isn't it dangerous for passwords and keys to be in JS?</a></li>
-              <li><a href="#but-wait-what-if-i-want-items-private-have-permissions-or-have-an-acl">But wait, what if I want items private, have permissions, or have an ACL?</a></li>
-              <li><a href="#how-can-i-search-for-other-users-or-find-things">How can I search for other users or find things?</a></li>
-              <li><a href="#does-this-work-for-collaborative-apps-where-multiple-users-edit-the-same-object">Does this work for collaborative apps, where multiple users edit the same object?</a></li>
-              <li><a href="#how-do-my-users-pay-for-things">How do my users pay for things?</a></li>
-              <li><a href="#other-questions">Other questions?</a></li>
+              <li><a href="/docs/Todo-Dapp#but-cdns-are-dangerous">But CDNs are dangerous!</a></li>
+              <li><a href="/docs/Todo-Dapp#what-about-require-import-etc">What about require, import, etc.?</a></li>
+              <li><a href="/docs/Todo-Dapp#what-is-rtc-sea-etc">What is RTC, SEA, etc.?</a></li>
+              <li><a href="/docs/Todo-Dapp#arent-those-servers-i-thought-gun-was-p2p">Aren't those servers? I thought GUN was P2P!</a></li>
+              <li><a href="/docs/Todo-Dapp#how-do-peers-discover-each-other">How do peers discover each other?</a></li>
+              <li><a href="/docs/Todo-Dapp#where-does-data-get-stored">Where does data get stored?!</a></li>
+              <li><a href="/docs/Todo-Dapp#but-usernames-and-passwords-arent-unique-or-secure">But usernames and passwords aren't unique or secure!</a></li>
+              <li><a href="/docs/Todo-Dapp#what-happens-if-a-user-forgets-their-password">What happens if a user forgets their password?</a></li>
+              <li><a href="/docs/Todo-Dapp#isnt-it-dangerous-for-passwords-and-keys-to-be-in-js">Isn't it dangerous for passwords and keys to be in JS?</a></li>
+              <li><a href="/docs/Todo-Dapp#but-wait-what-if-i-want-items-private-have-permissions-or-have-an-acl">But wait, what if I want items private, have permissions, or have an ACL?</a></li>
+              <li><a href="/docs/Todo-Dapp#how-can-i-search-for-other-users-or-find-things">How can I search for other users or find things?</a></li>
+              <li><a href="/docs/Todo-Dapp#does-this-work-for-collaborative-apps-where-multiple-users-edit-the-same-object">Does this work for collaborative apps, where multiple users edit the same object?</a></li>
+              <li><a href="/docs/Todo-Dapp#how-do-my-users-pay-for-things">How do my users pay for things?</a></li>
+              <li><a href="/docs/Todo-Dapp#other-questions">Other questions?</a></li>
             </ul>
           </li>
           <li class="active has-sub">
             <a href="/docs/Learn-Code">Learn to Code</a>
             <ul>
               <li><a href="#step2">Step 2</a></li>
-              <li><a href="#step3">App</a></li>
-              <li><a href="#step=Peers">Peers</a></li>
-              <li><a href="#step=Deploy">Deploy</a></li>
-              <li><a href="#does-this-work-for-collaborative-apps-where-multiple-users-edit-the-same-object">Does this work for collaborative apps, where multiple users edit the same object?</a></li>
-              <li><a href="#other-questions">Other questions?</a></li>
+              <li><a href="#step3">Step 3</a></li>
+              <li><a href="#step=Peers">Step 4</a></li>
+              <li><a href="#step=Deploy">Step 6</a></li>
+              <li><a href="#step=Thoughts">Step 7</a></li>
+              <li><a href="#step=Thoughts">Step 8</a></li>
+            </ul>
+          </li>
+          <li class="active has-sub">
+            <a href="/docs/Basic-Todo-App-Tutorial">Basic Todo List</a>
+            <ul>
+              <li><a href="/docs/Basic-Todo-App-Tutorial#step2">Add GUN</a></li>
+              <li><a href="/docs/Basic-Todo-App-Tutorial#step3">Show the todos</a></li>
+              <li><a href="/docs/Basic-Todo-App-Tutorial#step=Peers">Edit todos</a></li>
+              <li><a href="/docs/Basic-Todo-App-Tutorial#step=Deploy">Add a done state</a></li>
+              <li><a href="/docs/Basic-Todo-App-Tutorial#e">Delete todos</a></li>
+              <li><a href="/docs/Basic-Todo-App-Tutorial#other-questions">Well done</a></li>
             </ul>
           </li>
         </ul>
       </li>
-      <li class="has-sub">
+      <li>
         <a href="/docs/Graph-Guide">Guides</a>
         <ul>
           <li><a href="/docs/Graph-Guide">Intro to Graphs</a></li>
-          <li class="has-sub">
+          <li>
             <a href="/docs/Basic-Todo-App-Guide">Basic Todo List</a>
             <ul>
-              <li><a href="#the-basic-html">Intro to Graphs</a></li>
-              <li><a href="#add-gun">Add GUN</a></li>
-              <li><a href="#show-the-todos">Show the todos</a></li>
-              <li><a href="#edit-todos">Edit todos</a></li>
-              <li><a href="#show-the-todos">Show the todos</a></li>
-              <li><a href="#edit-todos">Edit todos</a></li>
-              <li><a href="#add-a-done-state">Add a done state</a></li>
-              <li><a href="#delete-todos">Delete todos</a></li>
-              <li><a href="#now-refresh-the-browser">Now refresh the browser</a></li>
-              <li><a href="#the-full-code">The full code</a></li>
+              <li><a href="/docs/Basic-Todo-App-Guide#the-basic-html">Intro to Graphs</a></li>
+              <li><a href="/docs/Basic-Todo-App-Guide#add-gun">Add GUN</a></li>
+              <li><a href="/docs/Basic-Todo-App-Guide#show-the-todos">Show the todos</a></li>
+              <li><a href="/docs/Basic-Todo-App-Guide#edit-todos">Edit todos</a></li>
+              <li><a href="/docs/Basic-Todo-App-Guide#add-a-done-state">Add a done state</a></li>
+              <li><a href="/docs/Basic-Todo-App-Guide#delete-todos">Delete todos</a></li>
+              <li><a href="/docs/Basic-Todo-App-Guide#now-refresh-the-browser">Now refresh the browser</a></li>
+              <li><a href="/docs/Basic-Todo-App-Guide#the-full-code">The full code</a></li>
             </ul>
           </li>
-          <li class="has-sub">
+          <li>
             <a href="/docs/React-Native">React Native</a>
             <ul>
-              <li><a href="#prerequisites">Prerequisites</a></li>
-              <li><a href="#web-hello-world">Web Hello World</a></li>
-              <li><a href="#react-native-dev-environment">React Native Dev Environment</a></li>
-              <li><a href="#hello-world-gun-in-react-native">Hello World GUN in React Native</a></li>
-              <li><a href="#development-tipss">Development Tips</a></li>
-              <li><a href="#long-term-storage">Long Term Storage</a></li>
-              <li><a href="#local-development">Long Term Storage</a></li>
-              <li><a href="#example-application">Example Application</a></li>
+              <li><a href="/docs/React-Native#prerequisites">Prerequisites</a></li>
+              <li><a href="/docs/React-Native#web-hello-world">Web Hello World</a></li>
+              <li><a href="/docs/React-Native#react-native-dev-environment">React Native Dev Environment</a></li>
+              <li><a href="/docs/React-Native#hello-world-gun-in-react-native">Hello World GUN in React Native</a></li>
+              <li><a href="/docs/React-Native#development-tipss">Development Tips</a></li>
+              <li><a href="/docs/React-Native#long-term-storage">Long Term Storage</a></li>
+              <li><a href="/docs/React-Native#local-development">Long Term Storage</a></li>
+              <li><a href="/docs/React-Native#example-application">Example Application</a></li>
             </ul>
           </li>
           <li><a href="/docs/Using-Amazon-S3-for-Storage">AWS S3</a></li>
@@ -108,7 +117,7 @@
         </ul>
       </li>
       <li><a href="/docs/FAQ">FAQ</a></li>
-      <li class="has-sub">
+      <li>
         <a href="/">How</a>
         <ul>
           <li><a href="/docs/How-to-Run-A-GUN-Server">How to Run A GUN Server</a></li>
@@ -128,194 +137,202 @@
           <li><a href="/docs/Contributing">How to Contribute</a></li>
         </ul>
       </li>
-      <li class="has-sub">
+      <li>
         <a href="/">Why</a>
         <ul>
-          <li><a href="/">Why Performance Matters</a></li>
+          <li><a href="/docs/100000-ops-sec-in-IE6-on-2GB-Atom-CPU">Why Performance Matters</a></li>
         </ul>
       </li>
-      <li class="has-sub">
+      <li>
         <a href="/">Who</a>
         <ul>
-          <li><a href="/">How to Help</a></li>
-          <li><a href="/">How to Contribute</a></li>
-          <li><a href="/">Awesome List</a></li>
+          <li><a href="/docs/Help">How to Help</a></li>
+          <li><a href="/docs/Contributing">How to Contribute</a></li>
+          <li><a href="/docs/Awesome-GUN">Awesome List</a></li>
         </ul>
       </li>
-      <li class="has-sub">
+      <li>
         <a href="/">What</a>
         <ul>
-          <li><a href="/">Roadmap</a></li>
-          <li><a href="/">Why GUN Won't Shut Down</a></li>
+          <li><a href="/docs/Roadmap">Roadmap</a></li>
+          <li><a href="/docs/Why-GUN-Won%27t-Shut-Down">Why GUN Won't Shut Down</a></li>
         </ul>
       </li>
-      <li class="has-sub">
+      <li>
         <a href="/">Architecture</a>
         <ul>
-          <li><a href="/">How to Port GUN</a></li>
-          <li><a href="/">CAP</a></li>
-          <li><a href="/">DAM</a></li>
-          <li><a href="/">CRDT</a></li>
-          <li><a href="/">PTSD</a></li>
-          <li><a href="/">PANIC</a></li>
-          <li><a href="/">PARTY</a></li>
-          <li><a href="/">Iris</a></li>
-          <li><a href="/">Cartoon Cryptography</a></li>
-          <li><a href="/">Graph Data Structure</a></li>
-          <li><a href="/">Graph Data Structure 2</a></li>
-          <li><a href="/">Hypothetical Amnesia Machine</a></li>
-          <li><a href="/">Authentication</a></li>
-          <li><a href="/">Adapter Performance</a></li>
-          <li><a href="/">Service Discovery</a></li>
-          <li><a href="/">Terminology</a></li>
-          <li><a href="/">Sharding</a></li>
-          <li><a href="/">JavaScript</a></li>
-          <li><a href="/">Shim</a></li>
-          <li><a href="/">Null</a></li>
+          <li>
+            <a href="/docs/Porting-GUN">How to Port GUN</a>
+            <ul>
+              <li><a href="/docs/Porting-GUN#running-a-server">Running a Server</a></li>
+              <li><a href="/docs/Porting-GUN#graph">Graph</a></li>
+              <li><a href="/docs/Porting-GUN#gun-wire-spec">GUN Wire Spec</a></li>
+              <li><a href="/docs/Porting-GUN#conflict-resolution---this-section-is-not-finished-and-will-probably-be-entirely-rewritten">Conflict Resolution - THIS SECTION IS NOT FINISHED AND WILL PROBABLY BE ENTIRELY REWRITTEN</a></li>
+              <li><a href="/docs/Porting-GUN#work-in-progress">Work in Progress</a></li>
+            </ul>
+          </li>
+          <li><a href="/docs/CAP-Theorem">CAP</a></li>
+          <li><a href="/docs/DAM">DAM</a></li>
+          <li><a href="/docs/Conflict-Resolution-with-Guns">CRDT</a></li>
+          <li><a href="/docs/PTSD">PTSD</a></li>
+          <li><a href="/docs/Panic">PANIC</a></li>
+          <li><a href="/docs/Party">PARTY</a></li>
+          <li><a href="/docs/Iris">Iris</a></li>
+          <li><a href="/docs/Cartoon-Cryptography">Cartoon Cryptography</a></li>
+          <li><a href="/docs/Simple-introduction-to-graph-data-structures">Graph Data Structure</a></li>
+          <li><a href="/docs/GUN’s-Data-Format-%28JSON%29">Graph Data Structure 2</a></li>
+          <li><a href="/docs/Hypothetical-Amnesia-Machine">Hypothetical Amnesia Machine</a></li>
+          <li><a href="/docs/Security%2C-Authentication%2C-Authorization">Authentication</a></li>
+          <li><a href="/docs/Adapter-Performance">Adapter Performance</a></li>
+          <li><a href="/docs/Service-Discovery">Service Discovery</a></li>
+          <li><a href="/docs/Glossary">Terminology</a></li>
+          <li><a href="/docs/Sharding">Sharding</a></li>
+          <li><a href="/docs/javascript">JavaScript</a></li>
+          <li><a href="/docs/shim.js">Shim</a></li>
+          <li><a href="/docs/Null">Null</a></li>
         </ul>
       </li>
-      <li class="has-sub">
-        <a href="/">AXE</a>
+
+      <li>
+        <a href="/docs/AXE">AXE</a>
         <ul>
-          <li><a href="/">Advanced eXchange Equation</a></li>
-          <li><a href="/">Cartoon Whitepaper</a></li>
-          <li><a href="/">Lightning Talk</a></li>
-          <li><a href="/">Whitepaper</a></li>
-          <li><a href="/">Contributing</a></li>
-          <li><a href="/">Roadmap</a></li>
-          <li><a href="/">Code</a></li>
-          <li><a href="/">FAQ</a></li>
+          <li><a href="/docs/AXE#advanced-exchange-equation">Advanced eXchange Equation</a></li>
+          <li><a href="/docs/AXE#cartoon-whitepaper">Cartoon Whitepaper</a></li>
+          <li><a href="/docs/AXE#lightning-talk">Lightning Talk</a></li>
+          <li><a href="/docs/AXE#whitepaper">Whitepaper</a></li>
+          <li><a href="/docs/AXE#contributing">Contributing</a></li>
+          <li><a href="/docs/AXE#roadmap">Roadmap</a></li>
+          <li><a href="/docs/AXE#code">Code</a></li>
+          <li><a href="/docs/AXE#faq">FAQ</a></li>
         </ul>
       </li>
     </ul>
   </li>
   <li class="active has-sub">
-    <a href="/">API</a>
+    <a href="/docs/API">API</a>
     <ul>
-      <li class="has-sub">
+      <li>
         <a href="/docs/API">GUN API</a>
         <ul>
-          <li class="has-sub">
-            <a href="#-core-api-">-- Core API --</a>
+          <li>
+            <a href="/docs/API#-core-api-">-- Core API --</a>
             <ul>
-              <li><a href="#-a-name-gun-a-gun-options-">Gun(options)</a></li>
-              <li><a href="#-a-name-put-a-gun-put-data-callback-">gun.put(data, callback)</a></li>
-              <li><a href="#-a-name-get-a-gun-get-key-">gun.get(key)</a></li>
-              <li><a href="#-a-name-opt-a-gun-opt-options-">gun.opt(options)</a></li>
-              <li><a href="#-a-name-back-a-gun-back-amount-">gun.back(amount)</a></li>
+              <li><a href="/docs/API#options">Gun(options)</a></li>
+              <li><a href="/docs/API#gunputdata-callback">gun.put(data, callback)</a></li>
+              <li><a href="/docs/API#gungetkey">gun.get(key)</a></li>
+              <li><a href="/docs/API#-gunoptoptions">gun.opt(options)</a></li>
+              <li><a href="/docs/API#gunbackamount">gun.back(amount)</a></li>
             </ul>
           </li>
 
-          <li class="has-sub">
-            <a href="#-main-api-">-- Main API --</a>
+          <li>
+            <a href="/docs/API#-main-api-">-- Main API --</a>
             <ul>
-              <li><a href="#-a-name-on-a-gun-on-callback-option-">gun.on(callback, option)</a></li>
-              <li><a href="#-a-name-once-a-gun-once-callback-option-">gun.once(callback, option)</a></li>
+              <li><a href="/docs/API#-gunoncallback-option">gun.on(callback, option)</a></li>
+              <li><a href="/docs/API#-gunoncecallback-option">gun.once(callback, option)</a></li>
               <li>
-                <a href="#-a-name-set-a-gun-set-data-callback-">gun.set(data, callback) gun.map(callback)</a>
+                <a href="/docs/API#gunsetdata-callback">gun.set(data, callback) gun.map(callback)</a>
               </li>
             </ul>
           </li>
 
-          <li class="has-sub">
-            <a href="#-extended-api-">-- Extended API --</a>
+          <li>
+            <a href="/docs/API#-extended-api-">-- Extended API --</a>
             <ul>
-              <li><a href="#-a-name-path-a-gun-path-key-">gun.path(key)</a></li>
-              <li><a href="#-a-name-not-a-gun-not-callback">gun.not(callback)</a></li>
-              <li><a href="#-a-name-open-a-gun-open-callback-">gun.open(callback)</a></li>
-              <li><a href="#-a-name-load-a-gun-load-cb-opt-">gun.load(cb, opt)</a></li>
-              <li><a href="#-a-name-then-a-gun-then-cb-">gun.then(cb)</a></li>
-              <li><a href="#-promise-cb-">.promise(cb)</a></li>
-              <li><a href="#-a-name-bye-a-gun-bye-">gun.bye()</a></li>
-              <li><a href="#-a-name-later-a-gun-later-cb-seconds-">gun.later(cb, seconds)</a></li>
-              <li><a href="#-a-name-unset-a-gun-unset-node-">gun.unset(node)</a></li>
+              <li><a href="/docs/API#gunpathkey">gun.path(key)</a></li>
+              <li><a href="/docs/API#-gunnotcallback">gun.not(callback)</a></li>
+              <li><a href="/docs/API#-gunopencallback">gun.open(callback)</a></li>
+              <li><a href="/docs/API#-gunloadcb-opt">gun.load(cb, opt)</a></li>
+              <li><a href="/docs/API#-gunthencb">gun.then(cb)</a></li>
+              <li><a href="/docs/API#promisecb">.promise(cb)</a></li>
+              <li><a href="/docs/API#-gunbye">gun.bye()</a></li>
+              <li><a href="/docs/API#-gunlatercb-seconds">gun.later(cb, seconds)</a></li>
+              <li><a href="/docs/API#-gununsetnode">gun.unset(node)</a></li>
             </ul>
           </li>
 
-          <li class="has-sub">
-            <a href="/">-- Gun utils --</a>
+          <li>
+            <a href="/docs/API#-a-name-utilities-a-gun-utils-">-- Gun utils --</a>
             <ul>
-              <li><a href="/">Gun.node.is(data)</a></li>
-              <li><a href="/">Gun.node.soul(data)</a></li>
-              <li><a href="/">Gun.node.ify(json)</a></li>
+              <li><a href="/docs/API#gunnodeisdata">Gun.node.is(data)</a></li>
+              <li><a href="/docs/API#gunnodesouldata">Gun.node.soul(data)</a></li>
+              <li><a href="/docs/API#gunnodeifyjson">Gun.node.ify(json)</a></li>
             </ul>
           </li>
         </ul>
       </li>
-      <li class="has-sub">
-        <a href="/docs/API">SEA API</a>
+      <li>
+        <a href="/docs/SEA">SEA API</a>
         <ul>
-          <li><a href="/">Quickstart</a></li>
-          <li><a href="/">Return</a></li>
-          <li><a href="/">Errors</a></li>
-          <li><a href="/">Work</a></li>
-          <li><a href="/">Pair</a></li>
-          <li><a href="/">sign</a></li>
-          <li><a href="/">verify</a></li>
-          <li><a href="/">encrypt</a></li>
-          <li><a href="/">decrypt</a></li>
+          <li><a href="/docs/SEA#quickstart">Quickstart</a></li>
+          <li><a href="/docs/SEA#return">Return</a></li>
+          <li><a href="/docs/SEA#errors">Errors</a></li>
+          <li><a href="/docs/SEA#work">Work</a></li>
+          <li><a href="/docs/SEA#pair">Pair</a></li>
+          <li><a href="/docs/SEA#sign">sign</a></li>
+          <li><a href="/docs/SEA#verify">verify</a></li>
+          <li><a href="/docs/SEA#encrypt">encrypt</a></li>
+          <li><a href="/docs/SEA#decrypt">decrypt</a></li>
         </ul>
       </li>
-      <li class="has-sub">
-        <a href="/">RAD API</a>
+      <li>
+        <a href="/docs/RAD">RAD API</a>
         <ul>
-          <li><a href="/">Install</a></li>
-          <li><a href="/">Lex</a></li>
-          <li><a href="/">Without</a></li>
-          <li><a href="/">API</a></li>
-          <li><a href="/">Write</a></li>
-          <li><a href="/">Read</a></li>
+          <li><a href="/docs/RAD#install">Install</a></li>
+          <li><a href="/docs/RAD#lex">Lex</a></li>
+          <li><a href="/docs/RAD#without">Without</a></li>
+          <li><a href="/docs/RAD#api">API</a></li>
+          <li><a href="/docs/RAD#write">Write</a></li>
+          <li><a href="/docs/RAD#read">Read</a></li>
         </ul>
       </li>
-      <li><a href="/">JOY API</a></li>
-      <li class="has-sub">
+      <li><a href="/docs/JOY">JOY API</a></li>
+      <li>
         <a href="/">Adapters</a>
         <ul>
-          <li class="has-sub">
-            <a href="/">Storage</a>
+          <li>
+            <a href="/docs/Storage">Storage</a>
             <ul>
-              <li><a href="/">Included Storage Engines</a></li>
-              <li><a href="/">localStorage</a></li>
-              <li><a href="/">File</a></li>
-              <li><a href="/">Radix</a></li>
-              <li><a href="/">S3</a></li>
-              <li><a href="/">IPFS</a></li>
-              <li><a href="/">Third Party Storage Solutions</a></li>
-              <li><a href="/">Level</a></li>
-              <li><a href="/">File System (Alt1) </a></li>
-              <li><a href="/">Sqlite/ODBC (SACK)</a></li>
-              <li><a href="/">Flint</a></li>
-              <li><a href="/">MongoDB</a></li>
-              <li><a href="/">MySQL</a></li>
-              <li><a href="/">Cassandra</a></li>
-              <li><a href="/">Elasticsearch</a></li>
-              <li><a href="/">LMDB</a></li>
+              <li><a href="/docs/Storage#included-storage-engines">Included Storage Engines</a></li>
+              <li><a href="/docs/Storage#localstorage">localStorage</a></li>
+              <li><a href="/docs/Storage#file">File</a></li>
+              <li><a href="/docs/Storage#radix">Radix</a></li>
+              <li><a href="/docs/Storage#s3">S3</a></li>
+              <li><a href="/docs/Storage#ipfs">IPFS</a></li>
+              <li><a href="/docs/Storage#third-party-storage-solutions">Third Party Storage Solutions</a></li>
+              <li><a href="/docs/Storage#level">Level</a></li>
+              <li><a href="/docs/Storage#file-system-alt1">File System (Alt1) </a></li>
+              <li><a href="/docs/Storage#sqliteodbc-sack">Sqlite/ODBC (SACK)</a></li>
+              <li><a href="/docs/Storage#flint">Flint</a></li>
+              <li><a href="/docs/Storage#mongodb">MongoDB</a></li>
+              <li><a href="/docs/Storage#mysql">MySQL</a></li>
+              <li><a href="/docs/Storage#cassandra">Cassandra</a></li>
+              <li><a href="/docs/Storage#elasticsearch">Elasticsearch</a></li>
+              <li><a href="/docs/Storage#lmdb">LMDB</a></li>
             </ul>
           </li>
-          <li><a href="/">Sub Product</a></li>
-          <li><a href="/">Sub Product</a></li>
-          <li class="has-sub">
-            <a href="/">Radisk</a>
+          <li>
+            <a href="/docs/Radisk">Radisk</a>
             <ul>
-              <li><a href="/">Radisk Storage Engine</a></li>
+              <li><a href="/docs/Radisk#radisk-storage-engine">Radisk Storage Engine</a></li>
             </ul>
           </li>
-          <li class="has-sub">
-            <a href="/">Building Storage Adapters</a>
+          <li>
+            <a href="/docs/Building-Storage-Adapters">Building Storage Adapters</a>
             <ul>
-              <li><a href="/">Use RAD Instead</a></li>
-              <li><a href="/">Hook Into Gun <= v0.2019.x IO Events</a></li>
-              <li><a href="/">Storing data (put requests)</a></li>
-              <li><a href="/">Request Formats</a></li>
-              <li><a href="/">Acknowledge a write</a></li>
-              <li><a href="/">Retrieving data (get requests)</a></li>
-              <li><a href="/">get request format</a></li>
-              <li><a href="/">Acknowledging a get / send back data</a></li>
-              <li><a href="/">Streaming Data back to Gun</a></li>
-              <li><a href="/">Gun Helper Methods</a></li>
-              <li><a href="/">Words of Caution</a></li>
+              <li><a href="/docs/Building-Storage-Adapters#use-rad-instead">Use RAD Instead</a></li>
+              <li><a href="/docs/Building-Storage-Adapters#hook-into-gun--v02019x-io-events">Hook Into Gun <= v0.2019.x IO Events</a></li>
+              <li><a href="/docs/Building-Storage-Adapters#storing-data-put-requests">Storing data (put requests)</a></li>
+              <li><a href="/docs/Building-Storage-Adapters#storing-data-put-requests/request-formats">Request Formats</a></li>
+              <li><a href="/docs/Building-Storage-Adapters#acknowledge-a-write">Acknowledge a write</a></li>
+              <li><a href="/docs/Building-Storage-Adapters#retrieving-data-get-requests">Retrieving data (get requests)</a></li>
+              <li><a href="/docs/Building-Storage-Adapters#get-request-format">get request format</a></li>
+              <li><a href="/docs/Building-Storage-Adapters#acknowledging-a-get--send-back-data">Acknowledging a get / send back data</a></li>
+              <li><a href="/docs/Building-Storage-Adapters#streaming-data-back-to-gun">Streaming Data back to Gun</a></li>
+              <li><a href="/docs/Building-Storage-Adapters#gun-helper-methods">Gun Helper Methods</a></li>
+              <li><a href="/docs/Building-Storage-Adapters#words-of-caution">Words of Caution</a></li>
               <li>
-                <a href="/" >Alternative to writing your own adapter from scratch</a>
+                <a href="/docs/Building-Storage-Adapters#alternative-to-writing-your-own-adapter-from-scratch" >Alternative to writing your own adapter from scratch</a>
               </li>
             </ul>
           </li>
