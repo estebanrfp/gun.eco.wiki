@@ -5,27 +5,27 @@
   <li class="active has-sub" var="name">
     <a href="/docs/Introduction">Primeros pasos</a>
     <ul>
-      <li class="has-sub">
+      <li>
         <a href="/docs/Introduction">Introducción</a>
         <ul>
-          <li><a href="#offline-first">Offline-First</a></li>
-          <li><a href="#distribuido">Distribuido</a></li>
-          <li><a href="/docs/Testing">Testing new MarkDown Module</a></li>
+          <li><a href="/docs/Introduction#offline-first">Offline-First</a></li>
+          <li><a href="/docs/Introduction#distribuido">Distribuido</a></li>
+          <li><a href="/docs/Testing">Testing Module</a></li>
         </ul>
       </li>
-      <li class="has-sub">
+      <li>
         <a href="/docs/Installation">Instalación</a>
         <ul>
-          <li><a href="#navegador">Navegador</a></li>
-          <li><a href="#node">Node</a></li>
+          <li><a href="/docs/Installation#navegador">Navegador</a></li>
+          <li><a href="/docs/Installation#node">Node</a></li>
         </ul>
       </li>
       <li><a href="/docs/Hello-World">Hola Mundo</a></li>
-      <li class="has-sub">
+      <li>
         <a href="/docs/Next-Steps">Próximos pasos</a>
         <ul>
-          <li><a href="#desarrolladores-de-aplicaciones">Desarrolladores de Aplicaciones</a></li>
-          <li><a href="#arquitectos-de-software">Arquitectos de Software</a></li>
+          <li><a href="/docs/Next-Steps#desarrolladores-de-aplicaciones">Desarrolladores de Aplicaciones</a></li>
+          <li><a href="/docs/Next-Steps#arquitectos-de-software">Arquitectos de Software</a></li>
         </ul>
       </li>
       <li><a href="/docs/Crash-Course">Curso intensivo</a></li>
@@ -34,7 +34,7 @@
   <li class="active has-sub">
     <a href="/">Aprender</a>
     <ul>
-      <li class="has-sub">
+      <li>
         <a href="/">Tutoriales</a>
         <ul>
           <li><a href="/docs/Todo-Dapp">Lista de tareas Dapp</a></li>
@@ -42,7 +42,7 @@
           <li><a href="/">Lista de tareas básicas</a></li>
         </ul>
       </li>
-      <li class="has-sub">
+      <li>
         <a href="/">Guías</a>
         <ul>
           <li><a href="/">Introducción a los gráficos</a></li>
@@ -56,7 +56,7 @@
         </ul>
       </li>
       <li><a href="/">Preguntas frecuentes</a></li>
-      <li class="has-sub">
+      <li>
         <a href="/">Cómo</a>
         <ul>
           <li><a href="/">Cómo ejecutar un servidor GUN</a></li>
@@ -76,13 +76,13 @@
           <li><a href="/">Cómo contribuir</a></li>
         </ul>
       </li>
-      <li class="has-sub">
+      <li>
         <a href="/">Por qué</a>
         <ul>
           <li><a href="/">Por qué es importante el rendimiento</a></li>
         </ul>
       </li>
-      <li class="has-sub">
+      <li>
         <a href="/">Quién</a>
         <ul>
           <li><a href="/">Como ayudar</a></li>
@@ -90,14 +90,14 @@
           <li><a href="/">Lista impresionante</a></li>
         </ul>
       </li>
-      <li class="has-sub">
+      <li>
         <a href="/">Qué</a>
         <ul>
           <li><a href="/">Roadmap</a></li>
           <li><a href="/">¿Por qué GUN no se apaga?</a></li>
         </ul>
       </li>
-      <li class="has-sub">
+      <li>
         <a href="/">Arquitectura</a>
         <ul>
           <li><a href="/">Cómo portar GUN</a></li>
@@ -122,7 +122,7 @@
           <li><a href="/">Null</a></li>
         </ul>
       </li>
-      <li class="has-sub">
+      <li>
         <a href="/">AXE</a>
         <ul>
           <li><a href="/">Ecuación de intercambio avanzada</a></li>
@@ -140,10 +140,10 @@
   <li class="active has-sub">
     <a href="/">API</a>
     <ul>
-      <li class="has-sub">
+      <li>
         <a href="/">GUN API</a>
         <ul>
-          <li class="has-sub">
+          <li>
             <a href="/">-- Core API --</a>
             <ul>
               <li><a href="/">Gun(options)</a></li>
@@ -154,8 +154,8 @@
             </ul>
           </li>
 
-          <li class="has-sub">
-            <a href="/">-- Main API --</a>
+          <li>
+            <a href="/docs/API#-main-api-">-- Main API --</a>
             <ul>
               <li><a href="/">gun.on(callback, option)</a></li>
               <li><a href="/">gun.once(callback, option)</a></li>
@@ -165,7 +165,7 @@
             </ul>
           </li>
 
-          <li class="has-sub">
+          <li>
             <a href="/">-- Extended API --</a>
             <ul>
               <li><a href="/">gun.path(key)</a></li>
@@ -180,7 +180,7 @@
             </ul>
           </li>
 
-          <li class="has-sub">
+          <li>
             <a href="/">-- Gun utils --</a>
             <ul>
               <li><a href="/">Gun.node.is(data)</a></li>
@@ -190,7 +190,7 @@
           </li>
         </ul>
       </li>
-      <li class="has-sub">
+      <li>
         <a href="/">SEA API</a>
         <ul>
           <li><a href="/">Inicio rápido</a></li>
@@ -204,7 +204,7 @@
           <li><a href="/">decrypt</a></li>
         </ul>
       </li>
-      <li class="has-sub">
+      <li>
         <a href="/">RAD API</a>
         <ul>
           <li><a href="/">Install</a></li>
@@ -216,10 +216,10 @@
         </ul>
       </li>
       <li><a href="/">JOY API</a></li>
-      <li class="has-sub">
+      <li>
         <a href="/">Adaptadores</a>
         <ul>
-          <li class="has-sub">
+          <li>
             <a href="/">Almacenamiento</a>
             <ul>
               <li><a href="/">Included Storage Engines</a></li>
@@ -242,13 +242,13 @@
           </li>
           <li><a href="/">Sub Product</a></li>
           <li><a href="/">Sub Product</a></li>
-          <li class="has-sub">
+          <li>
             <a href="/">Radisk</a>
             <ul>
               <li><a href="/">Radisk Storage Engine</a></li>
             </ul>
           </li>
-          <li class="has-sub">
+          <li>
             <a href="/">Building Storage Adapters</a>
             <ul>
               <li><a href="/">Use RAD Instead</a></li>
