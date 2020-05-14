@@ -3,7 +3,7 @@
     <a href="/" class="gunlogo">GUN DOCS</a>
   </li>
   <li class="active has-sub" var="name">
-    <a href="/docs/Introduction">Getting Started</a>
+    <a href="/docs/Introduction">Getting Started :-)</a>
     <ul>
       <li>
         <a href="/docs/Introduction">Introduction</a>
