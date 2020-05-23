@@ -1,6 +1,6 @@
 GUN funciona (of the box) con React Native.
 
- > Looking for just React docs? [Click here](./React).
+ > ¿Buscas solo documentos de React? [Haga clic aquí](./React).
 
  # Dependencies
 
