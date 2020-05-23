@@ -1,4 +1,4 @@
-GUN works out of the box with React Native.
+GUN funciona (of the box) con React Native.
 
  > Looking for just React docs? [Click here](./React).
 
