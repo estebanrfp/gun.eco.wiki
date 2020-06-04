@@ -30,7 +30,9 @@ Q&A
 
 ¿La caducidad solo funciona en el nivel superior? ¿O podemos usarlo en Iris para crear mensajes especiales que caduquen? ¿O incluso usarlo como una configuración de canal como "todos los mensajes caducan después de 7 días"? Podría ser bueno como un recurso de seguridad hasta que tengamos ratchet keys.
 
- - Everything in GUN is at top level. Just link it as a sub-object if you want it there.
- - This is wire level, hopefully somebody can wrap it with a nice API on top so devs don't have to type protocol symbols.
- - You specify any expiry in 1 second units, but for a soul, you cannot change it, tho a wrapper on top could "switch" by generating new tables as needed and managing context.
+ - Todo en GUN está al más alto nivel. Simplemente vincúlelo como un subobjeto si lo desea allí.
+ - Esto es a nivel de cable, es de esperar que alguien pueda envolverlo con una buena API en la parte superior para que los desarrolladores no tengan que escribir símbolos de protocolo.
+ - Usted especifica cualquier vencimiento en unidades de 1 segundo, pero para un alma, no puede cambiarla, aunque un contenedor en la parte superior podría "cambiar" al generar nuevas tablas según sea necesario y administrar el contexto.
  - Expiry is relative to HAM, no peer is forced to agree on what time it is, altho gun/nts.js will try to sync peer's time and find consensus (interesting easter eggs on this in the white paper), so don't assume expiry = security or true deletes. As it stands, I'm guessing RAD will store within-expiry records, but then has no way (yet) to garbage collect them later, data is probably still on disk & could certainly always be on other peers.
+
+- La caducidad es relativa a HAM, ningún par está obligado a acordar qué hora es, aunque gun/nts.js intentará sincronizar el tiempo de su par y encontrar un consenso (interesantes huevos de pascua sobre esto en el libro blanco), así que no asuma vencimiento = seguridad o eliminaciones verdaderas. Tal como está, supongo que RAD almacenará registros dentro del vencimiento, pero luego no tiene forma (todavía) de recolectarlos más tarde, los datos probablemente todavía estén en el disco y ciertamente siempre podrían estar en otros pares.
