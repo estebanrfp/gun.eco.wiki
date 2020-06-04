@@ -10,23 +10,25 @@ Inténtalo tú mismo:
 
 Experimentar con:
 
- - This tells SEA to hardcode 60 seconds (1 minute) expiry of records. (Set the limit you want, but it cannot be changed later unless new object, new soul with different limit).
- - Hyper mode: Combine it with [content hashed tables](./Content-Addressing)! `gun.get('room#name<?86400').get(hash).put(data)`, nobody can edit, can only add, index forgets after 1 day.
- - Note: **data may still be stored on disk**, but it does stop them from syncing to other peers, we can deal with disk later.
+ - Esto le dice a SEA que codifique 60 segundos (1 minuto) de vencimiento de los registros. (Establezca el límite que desea, pero no se puede cambiar más adelante a menos que sea un objeto nuevo, un alma nueva con un límite diferente).
 
-Now after 1min+ try reloading, and you'll see map().once not trigger old values!
-Have fun playing with it, EXTREMELY ALPHA, please report bugs!
+ - Modo Hyper: ¡combínalo con [tablas hash de contenido] (./Content-Addressing)! `gun.get('room#name<?86400').get(hash).put(data)`, nadie puede editar, solo puede agregar, indexa y olvida después de 1 día.
 
-Hopefully this can super charge more advanced/complex collaborative features:
- - Online-only user inboxes
- - Meta-data coordination for threading convos/groups
- - Spawning 1-off WebRTC connections or other fallbacks, etc.
- - Faster indexing, have always recent results like Google search, AirBnB listings, etc.
- - Countless more mind blowing possibilities.
+- Nota: ** los datos aún pueden almacenarse en el disco **, pero impide que se sincronicen con otros pares, podemos tratar con el disco más adelante.
+
+Ahora, después de 1 minuto+ intente recargar, y verá map().once No desencadenar valores antiguos! Diviértete jugando con él, EXTREMADAMENTE ALFA, ¡por favor reporta errores!
+
+Esperemos que esto pueda super cargar características de colaboración más avanzadas/complejas:
+
+ - Bandejas de entrada de usuario (solo en línea)
+ - Coordinación de metadatos para enhebrar convos/grupos
+ - Generando conexiones WebRTC de 1 apagado u otros fallbacks, etc.
+ - Indización más rápida, tenga siempre resultados recientes como búsqueda en Google, listados de AirBnB, etc.
+ - Innumerables posibilidades más alucinantes.
 
 Q&A
 
-Does the expiration only work at the top level? Or can we use it in Iris to create special expiring messages? Or even use it as a channel config like “all messages expire after 7 days”? Might be good as a security stopgap until we have ratchet keys.
+¿La caducidad solo funciona en el nivel superior? ¿O podemos usarlo en Iris para crear mensajes especiales que caduquen? ¿O incluso usarlo como una configuración de canal como "todos los mensajes caducan después de 7 días"? Podría ser bueno como un recurso de seguridad hasta que tengamos ratchet keys.
 
  - Everything in GUN is at top level. Just link it as a sub-object if you want it there.
  - This is wire level, hopefully somebody can wrap it with a nice API on top so devs don't have to type protocol symbols.
