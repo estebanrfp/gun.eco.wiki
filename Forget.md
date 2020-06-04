@@ -1,14 +1,14 @@
 Forget, omitir, no sincronizar, etc. esta es una nueva regla aplicada por GUN + SEA en `>=0.2020.421`:
 
- > Note: Extremely alpha. Candidate protocol extension proposal, may be dropped or not included by default in SEA peers if it fails as an experiment.
+ > Nota: Extremadamente alfa. La propuesta de extensión de protocolo del candidato puede descartarse o no incluirse de manera predeterminada en los pares de SEA si falla como experimento.
 
-Try it yourself:
+Inténtalo tú mismo:
 
-1. Run local peer, open 2 browsers.
+1. Ejecute el par local, abra 2 navegadores.
 2. `gun.get('room-name<?60').set("Mark Nadal")`
 3. `gun.get('room-name<?60').map().once(console.log)`
 
-Experiment with:
+Experimentar con:
 
  - This tells SEA to hardcode 60 seconds (1 minute) expiry of records. (Set the limit you want, but it cannot be changed later unless new object, new soul with different limit).
  - Hyper mode: Combine it with [content hashed tables](./Content-Addressing)! `gun.get('room#name<?86400').get(hash).put(data)`, nobody can edit, can only add, index forgets after 1 day.
