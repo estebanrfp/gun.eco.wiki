@@ -2,7 +2,7 @@
   "navigation": [
     { "name": "Getting Started es",
       "pages": [
-        { "Introduction": "Introduction" },
+        { "Introduction": "Introduction es" },
         { "Installation": "Installation" },
         { "Hello World": "Hello-World" },
         { "Next Steps": "Next-Steps" },
