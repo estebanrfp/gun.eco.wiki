@@ -1,3 +1,22 @@
 ## Desarrollo
+Vanilla JavaScript / No Frameworks
+Virtual dOM propio / No react
+Multilenguaje EN / ES (escalable)
+PWA - Progresssive Web APP
+Offline First
+Basado en el concepto "Keep it simple"
+
+## Dinamic lenguage loading from gists files
+
+### fuente / documentos
+https://github.com/amark/gun/wiki [en]
+https://github.com/estebanrfp/gun/wiki [es]
+
+### fuente / menu en / es
+https://gist.github.com/estebanrfp/f4a1c0b1ff2ccd620bc98d84538571e8
 
 ## Futuro
+Descentrralized & P2P by GUN
++ other language sources
+
+Hecho con amor para la comunidad de Gun por @estebanrfp
