@@ -10,6 +10,8 @@
 
 - Offline First
 
+- Sistema adaptativo de búsqueda de documentos
+
 - Basado en el concepto "Keep it simple"
 
 ## lenguaje dinámico desde archivos gists
