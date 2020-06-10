@@ -27,6 +27,6 @@
 
 - Decentralized & P2P by GUN
 
-- + other language sources
+- + Otras fuentes de idiomas
 
 Hecho con amor para la comunidad de Gun por @estebanrfp
