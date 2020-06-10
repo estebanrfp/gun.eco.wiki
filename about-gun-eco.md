@@ -12,6 +12,8 @@
 
 - Sistema adaptativo de búsqueda de documentos
 
+- Conmutador / Color del tema & tamaño de fuente
+
 - Basado en el concepto "Keep it simple"
 
 ## lenguaje dinámico desde archivos gists
