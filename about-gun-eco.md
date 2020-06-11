@@ -38,4 +38,4 @@
 
 - +Otras fuentes de idiomas
 
-Hecho con amor para la comunidad de Gun por @marknadal & @estebanrfp
+Hecho con amor para la comunidad de Gun por @estebanrfp
