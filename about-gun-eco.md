@@ -29,8 +29,9 @@
 
 ### Sitio para probar nuevas funcionalidades
 
-- https://gun-eco.now.sh/ [primary]
-- https://gun-eco-ml.netlify.app/ [alternative]
+- https://gun-site-staging.netlify.app/docs/
+
+Este sitio replica la configuración y el entorno de gun.eco con fines de prueba.
 
 ## Futuro
 
