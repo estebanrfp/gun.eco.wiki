@@ -1,6 +1,6 @@
 # ¿Quieres usar GUN con Svelte?
 
-Here is a quick example of how gorgeous a GUN + Svelte integration can be:
+Aquí hay un ejemplo rápido de lo hermosa que puede ser una integración GUN + Svelte:
 
 ```html
 <script>
