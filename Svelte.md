@@ -20,31 +20,31 @@ let catName = ""
 
  > Para ver este enfoque en acción, verifique el [Svelte REPL](https://svelte.dev/repl/3c87b6cae4da4382b02d85c961490719?version=3.22.3).
 
-Before we show you the [magic](#magic), let's go over a more verbose integration & a [tutorial](#tutorial) so you can understand what is happening.
+Antes de mostrarte el [magic](#magic), repasemos una integración más detallada & un [tutorial](#tutorial) so you para que puedas entender lo que está sucediendo.
 
- > Or if you want to start with an [example chat app](https://github.com/vnglst/svelte-gundb-chat), check out this repo!
+ > O si quieres comenzar con un [ejemplo de aplicación de chat](https://github.com/vnglst/svelte-gundb-chat), ¡Mira este repositorio!
 
-## Guide
+## Guía
 
-Svelte has an [approach to reactivity](https://svelte.dev/blog/svelte-3-rethinking-reactivity) that couples very well with GUN, since you are able to use gun directly as a store within Svelte components. As a result, you can easily bind GUN data to Svelte in a way that feels like vanilla JavaScript, and is similar to the vanilla examples used in most of GUNs documentation.
+Svelte tiene un [enfoque de reactividad](https://svelte.dev/blog/svelte-3-rethinking-reactivity) eso se combina muy bien con GUN, ya que puedes usar gun directamente como una tienda dentro de los componentes Svelte. Como resultado, puede enlazar fácilmente los datos de GUN a Svelte de una manera que se siente como JavaScript vainilla, y es similar a los ejemplos de vainilla utilizados en la mayoría de la documentación de GUNs.
 
-Check out the examples below or try your hand in at a simple [todos example with the Svelte REPL](https://svelte.dev/repl/634ff063c3424bb9a203bd38cbaa2d73?version=3.16.4):
+Mira los ejemplos a continuación o prueba tu suerte de una manera simple [ejemplo de todos con el Svelte REPL](https://svelte.dev/repl/634ff063c3424bb9a203bd38cbaa2d73?version=3.16.4):
 
-## Create your own GUN bindings
-Sometimes you would rather use a store to do additional processing of Gun data, for example to render a date with a specific format.
+## Crea tus propios enlaces de Gun
+En ocasiones, preferiría usar una tienda para realizar un procesamiento adicional de los datos de Gun, por ejemplo, para representar una fecha con un formato específico.
 
-We have two recommended approaches to bind data to GUN with custom stores. One for use directly in Svelte components and one for writing stores that can be reused across components.
+Tenemos dos enfoques recomendados para vincular datos a GUN con tiendas personalizadas. Uno para usar directamente en componentes Svelte y otro para escribir tiendas que se pueden reutilizar en todos los componentes.
 
-#### Using GUN in a single component
-The recommended approach to bind GUN data directly to a Svelte component is this:
+#### Usando GUN en un solo componente
+El enfoque recomendado para vincular datos de GUN directamente a un componente Svelte es este:
 ```javascript
 <script>
-import { gun } from "./gunSetup.js" // Only initialize GUN once
+import { gun } from "./gunSetup.js" // Solo inicializa GUN una vez
 
-// Initialize a variable to store data from GUN
+// Inicializar una variable para almacenar datos de GUN
 let store = {}
 
-// Set up a GUN listener to update the value
+// Configure un evento listener GUN para actualizar el valor
 gun.get("cats").map().on(function(data, key) {
     if (data) {
         store[key] = data
