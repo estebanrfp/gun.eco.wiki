@@ -18,7 +18,7 @@ let catName = ""
 <input bind:value={catName} on:submit={() => cats.set({ name: catName })} />
 ```
 
- > To see this approach in action, check the [Svelte REPL](https://svelte.dev/repl/3c87b6cae4da4382b02d85c961490719?version=3.22.3).
+ > Para ver este enfoque en acción, verifique el [Svelte REPL](https://svelte.dev/repl/3c87b6cae4da4382b02d85c961490719?version=3.22.3).
 
 Before we show you the [magic](#magic), let's go over a more verbose integration & a [tutorial](#tutorial) so you can understand what is happening.
 
@@ -137,7 +137,7 @@ export const messages = customStore(ref.map(), {
 })
 ```
 
-This pattern makes for very clean markup in the component itself
+Este patrón hace un marcado muy limpio en el componente mismo
 
 ```html
 <script>
@@ -155,13 +155,13 @@ import { messages } from "./stores.js"
 ```
 
 ## Tutorial
-In this tutorial we will build a very basic todo application.
+En este tutorial crearemos una aplicación de tareas muy básica.
 
-Before we begin you should be familiar with Svelte and its APIs, as we will only focus on the data binding to GUN.
+Antes de comenzar, debe estar familiarizado con Svelte y sus API, ya que solo nos centraremos en el enlace de datos a GUN.
 
 ### Step 1 - Set up GUN
 
-Let's create a new file called `initGun.js`. It's better to do this in a separate file since you only want to initialize gun once. We'll import the gun object into the Svelte components from this file.
+Creemos un nuevo archivo llamado `initGun.js`. Es mejor hacer esto en un archivo separado, ya que solo desea inicializar Gun una vez. Importaremos el objeto de arma en los componentes Svelte de este archivo.
 
 ```javascript
 // initGun.js
@@ -176,7 +176,7 @@ import { gun } from "./initGun.js"
 </script>
 ```
 
-### Step 2 - Create an input to add Todos
+### Step 2 - Crear una entrada para agregar Todos
 ```html
 // App.svelte
 <script>
@@ -202,14 +202,14 @@ gun.get("todos").map().on(function(data, key) {
         store[key] = data
     } else {
         // gun.map() can return null (deleted) values for keys
-        // if so, this else clause will update your local variable
+        // si es así, esta cláusula más actualizará su variable local
         delete store[key]
         store = store
     }
 })
 
-// This syntax should familiar to you if you completed the official Svelte tutorial
-// We'll convert the store to a sorted list that can be iterated in the view
+// Esta sintaxis te resultará familiar si completaste el tutorial oficial de Svelte
+// Convertiremos la tienda a una lista ordenada que se puede iterar en la vista
 $: todos = Object.entries(store).sort((a, b) => a[1].done)
 </script>
 
@@ -220,7 +220,7 @@ $: todos = Object.entries(store).sort((a, b) => a[1].done)
 {/each}
 ```
 
-### Step 4 - Add update and delete actions
+### Step 4 - Agregar acciones de actualización y eliminación
 ```html
 <script>
 // ...
@@ -236,12 +236,12 @@ const remove = key => gun.get(key).put(null)
 {/each}
 ```
 
-And now we're finished! [Check it out in the Svelte REPL](https://svelte.dev/repl/84cccb9fff64494bbec852922940ea23?version=3.16.5)
+¡Y ahora hemos terminado! [Compruébalo en el Svelte REPL](https://svelte.dev/repl/84cccb9fff64494bbec852922940ea23?version=3.16.5)
 
-## Using Svelte's writable/readable stores
-You can also merge GUN with Svelte's own stores, but they are harder to work with compared to using the custom store in the (recommended) example at the top of this page.
+## Utilizando Svelte's writable/readable stores
+También puede fusionar GUN con las tiendas propias de Svelte, pero son más difíciles de trabajar en comparación con el uso de la tienda personalizada en el ejemplo (recomendado) en la parte superior de esta página.
 
-### Simple example with writable
+### Ejemplo simple con escritura
 
 ```javascript
 // stores.js
@@ -260,7 +260,7 @@ const todosRef = gun.get("todos")
 export const todos = createStore(todosRef, {})
 ```
 
-### Merged with svelte's writable store
+### Fusionada con la tienda de escritura de Svelte
 ```javascript
 // stores.js
 import { gun } from "./initGun.js"
@@ -291,7 +291,7 @@ export const todos = createMapStore(todosRef, {})
 
  ## Magic
 
-Curious how the gorgeous quick start example worked? Well, it turns out Svelte looks for a `.subscribe` attribute, so we can trick Svelte into pulling straight from GUN by adding this special extension:
+¿Curioso de cómo funcionó el magnífico ejemplo de inicio rápido? Bueno, resulta que Svelte busca un atributo `.subscribe`, por lo que podemos engañar a Svelte para que tire directamente de GUN agregando esta extensión especial:
 
 ```javascript
 // ./src/svelte-gun.js
@@ -323,8 +323,7 @@ Gun.chain.subscribe = function(publish) {
 export const gun = Gun()
 export default Gun
 ```
-
-Now Svelte will automatically pull from it. Certainly makes writing GUN powered Svelte apps easy! But we hope you enjoyed both the verbose integration and the magical ones.
+Ahora Svelte se retirará automáticamente de él. ¡Ciertamente hace que escribir aplicaciones Svelte con GUN sea fácil! Pero esperamos que haya disfrutado tanto la integración detallada como la mágica.
 
 ---
-Anything to add? [Add more to this article](https://github.com/amark/gun/wiki/Svelte/_edit)! 
+¿Algo que agregar? [Add more to this article](https://github.com/amark/gun/wiki/Svelte/_edit)! 
