@@ -1,4 +1,6 @@
-Think these docs could be improved? Contribute to the wiki! Or [comment](https://github.com/amark/gun/issues/70).
+we are translating this content (estamos traduciendo este contenido)
+
+¿Crees que estos documentos podrían mejorarse? ¡Contribuye a la wiki! O [comentario](https://github.com/amark/gun/issues/70).
 
 **Core API**
  - [Gun constructor](/docs/API#-a-name-gun-a-gun-options-)
