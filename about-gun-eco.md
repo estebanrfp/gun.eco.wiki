@@ -23,9 +23,11 @@
 - https://github.com/amark/gun/wiki [en]
 - https://github.com/estebanrfp/gun.eco/wiki [es]
 
-### Fuente / menu [en / es]
+### Source / menu [en / es / de]
 
-- https://gist.github.com/estebanrfp/f4a1c0b1ff2ccd620bc98d84538571e8
+https://raw.githubusercontent.com/gundb/gun-site/master/langs/menu-json-en.json
+https://raw.githubusercontent.com/gundb/gun-site/master/langs/menu-json-es.json
+https://raw.githubusercontent.com/gundb/gun-site/master/langs/menu-json-de.json
 
 ### Sitio para probar nuevas funcionalidades
 
