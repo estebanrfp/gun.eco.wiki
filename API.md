@@ -405,7 +405,17 @@ Once initially and whenever the property or node you're focused on changes, this
 
 Since gun streams data, the callback will probably be called multiple times as new chunk comes in.
 
-To remove a listener call .off() on the same property or node.
+To remove a listener call .off() on the same property or node. This removes all listeners. To remove a specific listener, the best current solution is as follows ([more details here](https://github.com/amark/gun/issues/713)): 
+```javascript
+var ev = null
+var listenerHandler = (value, key, _msg, _ev) => {
+  ev = _ev
+  //...
+}
+node.on(listenerHandler)
+node.get('someValue').put(6) //trigger listener to set ev
+ev.off() //remove listener
+```
 
  > Note: If data is a node (object), it may have `_` meta property on it. If you [delete](/docs/Delete) an item, you might get a `null` tombstone.
 
@@ -958,7 +968,7 @@ It returns itself, as in `gun.later() === gun`.
 
 ### Examples
 
-See a full working [example here, at jsbin](http://jsbin.com/veyezoxuhe/edit?html,js,console)!
+Ver un trabajo completo [ejemplo aquí, en jsbin](http://jsbin.com/veyezoxuhe/edit?html,js,console)!
 
 ```javascript
 gun.get('foo').put(data).later(function(data, key){
@@ -968,26 +978,26 @@ gun.get('foo').put(data).later(function(data, key){
 
 ### Unexpected behavior
 
-1. Exact timing is not guaranteed! Because it uses `setTimeout` underneath. Further, after the timeout, it must then open and load the snapshot, this will likely add at least `1`ms to the delay. **Experimental**: If this is problematic, please report it, as we can modify the implementation of `later` to be more precise.)
+1. ¡No se garantiza el tiempo exacto! Porque usa `setTimeout` debajo. Además, después del tiempo de espera, debe abrir y cargar el snapshot, esto probablemente agregará al menos `1`ms al retraso. **Experimental**: Si esto es problemático, infórmelo, ya que podemos modificar la implementación de `later` para ser más precisos).
 
-2. If a process/browser has to restart, the timeout will not be called. **Experimental**: If this behavior is needed, please report it, as it could be added to the implementation.
+2. Si un proceso / navegador tiene que reiniciarse, no se llamará el tiempo de espera. **Experimental**: Si este comportamiento es necesario, infórmelo, ya que podría agregarse a la implementación.
 
 
 
 ## <a name="unset"></a> gun.unset(node)
 
-> Warning: Not included by default! You must include it yourself via `require('gun/lib/unset.js')` or `<script src="https://cdn.jsdelivr.net/npm/gun/lib/unset.js"></script>`!
+> Advertencia: ¡No incluido por defecto! Debes incluirlo tú mismo a través de `require('gun/lib/unset.js')` or `<script src="https://cdn.jsdelivr.net/npm/gun/lib/unset.js"></script>`!
 
-After you save some data in an unordered list, you may need to remove it. 
+Después de guardar algunos datos en una lista desordenada, es posible que deba eliminarlos.
 
 ```JavaScript
 let gun = new Gun();
 let machines = gun.get('machines');
 let machine = gun.get('machine/tesseract');
 machine.put({faces: 24, cells: 8, edges: 32});
-// let's add machine to the list of machines;
+// agreguemos machine a la lista de machines;
 machines.set(machine);
-// now let's remove machine from the list of machines
+// ahora eliminemos machine de la lista machines
 machines.unset(machine);
 ```
 
@@ -997,26 +1007,24 @@ machines.unset(machine);
 
 # <a name="utilities"></a> -- Gun utils --
 
-While running, Gun provides several high-level utility functions for querying and manipulating our components.
+Mientras se ejecuta, Gun proporciona varias funciones de utilidad de alto nivel para consultar y manipular nuestros componentes.
 
-Note the capital "G" in `Gun`, as opposed to an instance variable called `gun`.
+Tenga en cuenta la "G" mayúscula en `Gun`, a diferencia de una variable de instancia llamada `gun`.
 
 
 
 ## Gun.node.is(data)
 
-Returns true if `data` is a gun node, otherwise false.
-
+Devuelve true si `data` es un nodo de gun; de lo contrario, es false.
 
 
 ## Gun.node.soul(data)
 
-Returns `data`'s `gun` ID (instead of manually grabbing its metadata i.e. `data["_"]["#"]`, which is faster but could change in the future).
+Devuelve el ID de `gun` de` data` (en lugar de tomar manualmente sus metadatos, es decir, `data["_"]["#"]`, que es más rápido pero podría cambiar en el futuro).
 
-Returns `undefined` if `data` is not correct gun data.
-
+Devuelve `undefined` si `data` no son datos de gun correctos.
 
 
 ## Gun.node.ify(json)
 
-Returns a "gun-ified" variant of the `json` input by injecting a new gun ID into the metadata field.
+Devuelve una variante "gun-ified" de la entrada `json` inyectando una nueva ID de gun en el campo de metadatos.
