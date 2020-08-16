@@ -50,35 +50,33 @@ we are translating this content (estamos traduciendo este contenido)
 ## <a name="gun"></a>Gun(options)
 
 <a href="https://youtu.be/zvo6jC1OA3Y" title="GUN constructor"><img src="http://img.youtube.com/vi/zvo6jC1OA3Y/0.jpg" width="425px"></a><br>
-Used to create a new gun database instance.
+Se utiliza para crear una nueva instancia de base de datos de armas.
 
 ```javascript
 var gun = Gun(options)
 ```
-> **note:** `Gun` works with or without the `new` operator.
+> **nota:** `Gun` funciona con o sin el operador `new`.
 
 ### Options
 
- - no parameters `undefined` creates a local datastore using the default persistence layer, either localStorage or [Radisk](/docs/Storage#radix).
+- sin parámetros `undefined` crea un almacén de datos local utilizando la capa de persistencia predeterminada, ya sea localStorage o [Radisk] (/docs/Storage#radix).
 
- - passing a URL `string` creates the above local datastore that also tries to sync with the URL.
+ - al pasar una "cadena" de URL se crea el almacén de datos local anterior que también intenta sincronizarse con la URL.
 
-   - or you can pass in an `array` of URLs to sync with multiple peers.
+   - o puede pasar un `array` de URLs para sincronizar con varios pares.
 
- - the previous options are actually aggregated into an `object`, which you can pass in yourself.
+ - las opciones anteriores se agregan en realidad a un `object`, que puede pasar usted mismo.
 
-   - `options.peers` is an object, where the URLs are properties, and the value is an empty object.
+   - `options.peers` es un objeto, donde las URLs son propiedades y el valor es un objeto vacío.
 
-   - `options.radisk` (boolean, default: `true`) creates and persists local (nodejs) data using [Radisk](/docs/Storage#radix).
+   - `options.radisk` (boolean, default: `true`) crea y persiste localmente (nodejs) usando datos [Radisk](/docs/Storage#radix).
 
-   - `options.localStorage` (boolean, default: `true`) persists local (browser) data to localStorage.
+   - `options.localStorage` (boolean, default: `true`) persiste los datos locales (navegador) en localStorage.
 
-   - `options.uuid` allows you to override the default 24 random alphanumeric soul generator with
-      your own function.
+   - `options.uuid` te permite anular el generador soul (alma) alfanumérico aleatorio predeterminado de 24 con tu propia función.
 
-   - `options['module name']` allows you to pass options to a 3rd party module. Their project README
-     will likely list the exposed options.
-     [Here is a list of such modules...](https://github.com/amark/gun/wiki/Modules)
+   - `options['module name']` permite pasar opciones a un módulo de terceros. Su proyecto README probablemente enumerará las opciones expuestas.
+     [Aquí hay una lista de dichos módulos...](https://github.com/amark/gun/wiki/Modules)
 
 ### Examples
 Sync with one peer
