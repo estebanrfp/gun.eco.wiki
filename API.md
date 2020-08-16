@@ -49,7 +49,7 @@ we are translating this content (estamos traduciendo este contenido)
 
 ## <a name="gun"></a>Gun(options)
 
-<a href="https://youtu.be/zvo6jC1OA3Y" title="GUN constructor"><img src="http://img.youtube.com/vi/zvo6jC1OA3Y/0.jpg" width="425px"></a><br>
+<a href="https://youtu.be/zvo6jC1OA3Y" title="GUN constructor"><img src="https://img.youtube.com/vi/zvo6jC1OA3Y/0.jpg" width="425px"></a><br>
 Se utiliza para crear una nueva instancia de base de datos de armas.
 
 ```javascript
@@ -113,7 +113,7 @@ Gun({
 
 ## <a name="put"></a>gun.put(data, callback)
 
-<a href="https://youtu.be/QLg-Z-y5sVo" title="GUN put"><img src="http://img.youtube.com/vi/QLg-Z-y5sVo/0.jpg" width="425px"></a><br>
+<a href="https://youtu.be/QLg-Z-y5sVo" title="GUN put"><img src="https://img.youtube.com/vi/QLg-Z-y5sVo/0.jpg" width="425px"></a><br>
 
 Save data into gun, syncing it with your connected peers.
 
@@ -247,7 +247,7 @@ For the most part, gun will handle this perfectly fine. It will attempt to autom
 ## <a name="get"></a>gun.get(key)
 Where to read data from.
 
-<a href="https://youtu.be/wNrIrrLffs4" title="GUN get"><img src="http://img.youtube.com/vi/wNrIrrLffs4/0.jpg" width="425px"></a><br>
+<a href="https://youtu.be/wNrIrrLffs4" title="GUN get"><img src="https://img.youtube.com/vi/wNrIrrLffs4/0.jpg" width="425px"></a><br>
 
 It takes two parameters:
 
@@ -394,7 +394,7 @@ gun.get('key').get('property').back()
 
 ## <a name="on"></a> gun.on(callback, option)
 
-<a href="https://youtu.be/SEneRvDQysE" title="GUN on"><img src="http://img.youtube.com/vi/SEneRvDQysE/0.jpg" width="425px"></a><br>
+<a href="https://youtu.be/SEneRvDQysE" title="GUN on"><img src="https://img.youtube.com/vi/SEneRvDQysE/0.jpg" width="425px"></a><br>
 
 Subscribe to updates and changes on a node or property in realtime.
 
@@ -483,7 +483,7 @@ It will be called many times.
 
 ## <a name="once"></a> gun.once(callback, option)
 
-<a href="https://youtu.be/k-CkP43-uJo" title="GUN once"><img src="http://img.youtube.com/vi/k-CkP43-uJo/0.jpg" width="425px"></a><br>
+<a href="https://youtu.be/k-CkP43-uJo" title="GUN once"><img src="https://img.youtube.com/vi/k-CkP43-uJo/0.jpg" width="425px"></a><br>
 
 Get the current data without subscribing to updates. Or `undefined` if it cannot be found.
 
@@ -572,7 +572,7 @@ gun.get('friends') /* is not the same as */ gun.get('friends').set(friend)
 
 ## <a name="map"></a>gun.map(callback)
 
-<a href="https://youtu.be/F2FSMsxMSic" title="GUN map"><img src="http://img.youtube.com/vi/F2FSMsxMSic/0.jpg" width="425px"></a><br>
+<a href="https://youtu.be/F2FSMsxMSic" title="GUN map"><img src="https://img.youtube.com/vi/F2FSMsxMSic/0.jpg" width="425px"></a><br>
 
 Map iterates over each property and item on a node, passing it down the chain, behaving like a forEach on your data. It also subscribes to every item as well and listens for newly inserted items. It accepts one argument:
 
@@ -658,7 +658,7 @@ gun.get(key).map() /* is not the same as */ gun.get(key)
 
 ## <a name="path"></a>gun.path(key)
 
-<a href="https://youtu.be/UDZGVYLNLAU" title="GUN path"><img src="http://img.youtube.com/vi/UDZGVYLNLAU/0.jpg" width="425px"></a><br>
+<a href="https://youtu.be/UDZGVYLNLAU" title="GUN path"><img src="https://img.youtube.com/vi/UDZGVYLNLAU/0.jpg" width="425px"></a><br>
 
 > Warning: This extension was removed from core, you probably shouldn't be using it!
 
@@ -966,7 +966,7 @@ It returns itself, as in `gun.later() === gun`.
 
 ### Examples
 
-Ver un trabajo completo [ejemplo aquí, en jsbin](http://jsbin.com/veyezoxuhe/edit?html,js,console)!
+Ver un trabajo completo [ejemplo aquí, en jsbin](https://jsbin.com/veyezoxuhe/edit?html,js,console)!
 
 ```javascript
 gun.get('foo').put(data).later(function(data, key){
