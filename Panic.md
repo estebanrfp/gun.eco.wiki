@@ -1,10 +1,10 @@
-Please see [this GitHub repo](https://github.com/gundb/panic-server) for general documentation. (spanish)
+Por favor mira [this GitHub repo](https://github.com/gundb/panic-server) para documentación general.
 
-## PANIC Test Quick Start Guide
+## Guía de inicio rápido de la prueba PANIC
 
-### Initial Setup
+### Configuración inicial
 
-Clone Gun, install dependencies and link globally:
+Clone Gun, instale dependencias y enlace globalmente:
 
 ```bash
 cd <gun root>
@@ -12,18 +12,18 @@ npm install
 npm link
 ```
 
-### Addition Setup
+### Configuración de adición
 
-Every time node packages change, you need to run the following:
+Cada vez que cambian los paquetes de nodos, debe ejecutar lo siguiente:
 
 ```bash
 cd node_modules/panic-client
 npm link gun
 ```
 
-### Running a PANIC Test
+### Ejecución de una prueba de pánico
 
-For example, if you want to run the test `load.js`:
+Por ejemplo, si desea ejecutar la prueba `load.js`:
 
 ```bash
 cd <gun root>
@@ -32,9 +32,9 @@ npm run test test/panic/load.js
 
 If:
 
-- You see `Server error: Cannot find module 'gun'`; or
-- The test `1) GUN has spawned!` fails (indicated by red color);
+- Tu ves `Server error: Cannot find module 'gun'`; or
+- La prueba `1) GUN has spawned!` fails (indicado por color rojo);
 
-then go back to setup.
+luego vuelva a la configuración.
 
-Feel free to jump on http://chat.gun.eco if you get stuck.
+Siéntete libre de saltar a http://chat.gun.eco si te quedas atascado.
