@@ -72,7 +72,7 @@ company.once(startup => console.log('The startup:', startup));
 Entonces, ¿qué pasa si realmente desea acceder a la propiedad de la ciudad en la dirección de la empresa? [`.get`](API#get) también le permite recorrer los pares clave/valor en sub-objetos. Toma esto por ejemplo:
 
 ```javascript
-company.get('address').get('city').once((value, key) => console.log('What is the city?', value))
+company.get('address').get('city').once((value, key) => console.log('What is the city?', value));
 ```
 
 ¡Buenas noticias! ¡Acabamos de descubrir que la empresa consiguió financiación y se trasladó a una nueva oficina! Sigamos adelante y actualicémoslo.
@@ -120,7 +120,7 @@ gun.get('alice')
   .get('employer')
   .get('employees').map()
   .get('name')
-  .once((data, key) => console.log('The employee', key, data))
+  .once((data, key) => console.log('The employee', key, data));
 ```
 
 Genial, ahora ejecútalo todo junto: http://jsbin.com/webikepoxa/edit?js,console (Presiona "Ejecutar", todos los registros excepto el último han sido comentados).GUN is that easy! And it all syncs in realtime across devices! Imagine what you can build?
