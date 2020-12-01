@@ -1,19 +1,19 @@
-_**THIS IS AN EARLY EXPERIMENTAL COMMUNITY SUPPORTED METHOD THAT MAY CHANGE API BEHAVIOR WITHOUT WARNING IN ANY FUTURE VERSION.**_
+_**ESTE ES UN MÉTODO EXPERIMENTAL PRINCIPAL CON APOYO COMUNITARIO QUE PUEDE CAMBIAR EL COMPORTAMIENTO API SIN ADVERTENCIA EN CUALQUIER VERSIÓN FUTURA.**_
 
-Do you want to allow someone to write to parts of your graph using their own key pair? Yes, this feature is for you. With SEA.certify, you can **create a Certificate and give it to the people that you allow to write to your own graph**. A Certificate is a plain text that describe **WHO** have the right to write to your graph, and **WHERE** they can write, and until **WHEN**. You don't need to encrypt the Certificate, because it must be readable by everyone and every peer so that everyone/every-peer could sync the incoming writes (using _**gun.put(data, null, {opt: {cert: certificate}})**_).
+¿Quiere permitir que alguien escriba en partes de su gráfico usando su propio par de claves? Sí, esta función es para ti. Con SEA.certify, puede **crear un Certificado y entregárselo a las personas a las que les permita escribir en su propio gráfico**. Un certificado es un texto sin formato que describe **QUIÉN** tiene derecho a escribir en su gráfico, y **DÓNDE** puede escribir, y hasta **CUÁNDO**. No es necesario encriptar el certificado, porque debe ser legible por todos y todos los pares para que todos/todos los pares puedan sincronizar las escrituras entrantes (usando _**gun.put (data, null, {opt: {cert : certificado}})**_).
 
-Your pub won't be shown in the Certificate. No one knows who created a Certificate. When the Certificate is used in a gun.put function, it will be verified by SEA against the pub of the graph owner.
+Su pub no se mostrará en el Certificado. Nadie sabe quién creó un certificado. Cuando el Certificado se utiliza en una función gun.put, SEA lo verificará con el pub del propietario del gráfico.
 
-# HOW TO USE SEA.CERTIFY
+# CÓMO USAR SEA.CERTIFY
 
 ```javascript
 SEA.certify(certificants, patterns, authority, cb, opt)
 ```
 
-* **certificants**: Certificants of the Certificate. These are the people you allow to write to your own graph. This could be:
-  * Everyone _**[string]**_: '*' <-- Star symbol means everyone/wildcard.
-  * A group of people _**[Array]**_: [Bob.pub, Dave.pub, Lili] <-- _Lili_ is an Object that contains _pub_ as a key, and SEA.certify will look for _Lili.pub_.
-  * A person _**[String || Object]**_: Pub of a person (ie. Bob.pub), or an Object that contains _pub_ as a key (ie. just Bob).
+* **certificants**: Certificantes del Certificado. Estas son las personas a las que les permite escribir en su propio gráfico. Esto podría ser:
+  * Todos _**[string]**_: '*' <-- El símbolo de estrella significa todos/comodín.
+  * Un grupo de personas _**[Array]**_: [Bob.pub, Dave.pub, Lili] <-- _Lili_ es un objeto que contiene _pub_ como una llave, y SEA.certify buscará _Lili.pub_.
+  * Una persona _**[String || Object]**_: Pub de una persona (ie. Bob.pub), o un objeto que contiene _pub_ como una llave (ie. solo Bob).
 
 * **patterns** _**[String || Array]**_: The rules of the Certificate. These rules are RegEx (Regular Expressions). These rules are used to check against **path**. **Path is a string that stands after your Pub** when someone tries to put data to your graph. For example, Bob is trying to run a gun.put like this: ```gun.get('~'+YourPub).get('private').get('deep').get('deeper').put('secret')```. In this case, the Path is ```private/deep/deeper```. Some examples of patterns:
 ```javascript
