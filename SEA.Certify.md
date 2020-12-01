@@ -15,20 +15,20 @@ SEA.certify(certificants, patterns, authority, cb, opt)
   * Un grupo de personas _**[Array]**_: [Bob.pub, Dave.pub, Lili] <-- _Lili_ es un objeto que contiene _pub_ como una llave, y SEA.certify buscará _Lili.pub_.
   * Una persona _**[String || Object]**_: Pub de una persona (ie. Bob.pub), o un objeto que contiene _pub_ como una llave (ie. solo Bob).
 
-* **patterns** _**[String || Array]**_: The rules of the Certificate. These rules are RegEx (Regular Expressions). These rules are used to check against **path**. **Path is a string that stands after your Pub** when someone tries to put data to your graph. For example, Bob is trying to run a gun.put like this: ```gun.get('~'+YourPub).get('private').get('deep').get('deeper').put('secret')```. In this case, the Path is ```private/deep/deeper```. Some examples of patterns:
+* **patterns** _**[String || Array]**_: Las reglas del Certificado. Estas reglas son RegEx (Regular Expressions). Estas reglas se utilizan para verificar **path**. **Path es un string que está detrás de tu Pub** cuando alguien intenta poner datos en tu gráfico. Por ejemplo, Bob está intentando ejecutar gun.put como este: ```gun.get('~'+YourPub).get('private').get('deep').get('deeper').put('secret')```. En este caso, el Path es ```private/deep/deeper```. Algunos ejemplos de patrones:
 ```javascript
-.* // every WHERE
+.* // every WHERE (En todas partes)
 
-^inbox.* // must starts with "inbox" and then every WHERE after "inbox". "get('inbox').get('Alice').get('secret').put('abc')" and "get('inbox').get('Bob').get('sensitive').put('something')" ARE ALL OK.
+^inbox.* // debe comenzar con "inbox" y luego cada WHERE después de "inbox". "get('inbox').get('Alice').get('secret').put('abc')" y "get('inbox').get('Bob').get('sensitive').put('something')" ESTAN TODOS OK.
 
-^inbox\/Bob$ // ONLY "get('inbox').get('Bob').put('something')" is OK, "get('inbox').get('Bob').get('deeper').put('something')" IS NOT OK
+^inbox\/Bob$ // ONLY "get('inbox').get('Bob').put('something')" is OK, "get('inbox').get('Bob').get('deeper').put('something')" NO ESTÁ BIEN
 
-[^inbox.*, ^projects.*, ^employees.*] // an Array of patterns/rules
+[^inbox.*, ^projects.*, ^employees.*] // un Array de patterns/rules
 ```
 
-* **authority**: Certificate Authority or Certificate Issuer. This is your priv, or your key pair.
+* **authority**: Certificate Authority ó Certificate Issuer. Esta es tu priv, o tu Par de claves.
 
-* **cb**: A callback function that runs after a Certificate is created.
+* **cb**: Un función callback que se ejecuta después de que se crea un certificado.
 
 * **opt**: Options of the Certificate. _Opt_ is an object that describe WHEN the Certificate expires, and a BLACKLIST in case you want to revoke access that you gave to someone.
   * **opt.expiry** **[Integer || Float]**: A timestamp (ie. _Date.now()+10000_ or _Gun.state()+10000_) to set the Certificate to expires in the future.
