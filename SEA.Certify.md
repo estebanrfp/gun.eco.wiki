@@ -17,7 +17,9 @@ SEA.certify(certificants, patterns, authority, cb, opt)
 
 * **patterns** _**[String || Array]**_: Las reglas del Certificado. Estas reglas son RegEx (Regular Expressions). Estas reglas se utilizan para verificar **path**. **Path es un string que está detrás de tu Pub** cuando alguien intenta poner datos en tu gráfico. Por ejemplo, Bob está intentando ejecutar gun.put como este:
  
-```gun.get('~'+YourPub).get('private').get('deep').get('deeper').put('secret')```
+```
+gun.get('~'+YourPub).get('private').get('deep').get('deeper').put('secret')
+```
 
  En este caso, el Path es ```private/deep/deeper```. Algunos ejemplos de patrones:
 
