@@ -16,6 +16,7 @@ SEA.certify(certificants, patterns, authority, cb, opt)
   * Una persona _**[String || Object]**_: Pub de una persona (ie. Bob.pub), o un objeto que contiene _pub_ como una llave (ie. solo Bob).
 
 * **patterns** _**[String || Array]**_: Las reglas del Certificado. Estas reglas son RegEx (Regular Expressions). Estas reglas se utilizan para verificar **path**. **Path es un string que está detrás de tu Pub** cuando alguien intenta poner datos en tu gráfico. Por ejemplo, Bob está intentando ejecutar gun.put como este: ```gun.get('~'+YourPub).get('private').get('deep').get('deeper').put('secret')```. En este caso, el Path es ```private/deep/deeper```. Algunos ejemplos de patrones:
+
 ```javascript
 .* // every WHERE (En todas partes)
 
@@ -34,8 +35,13 @@ SEA.certify(certificants, patterns, authority, cb, opt)
   * **opt.expiry** **[Integer || Float]**: Una marca de tiempo (ie. _Date.now()+10000_ or _Gun.state()+10000_) para configurar el Certificado para que expire en el futuro.
     * Si **opt.expiry** NO ESTÁ CONFIGURADO, el Certificado es válido PERMANENTEMENTE, ¡y esto es peligroso!
   * **opt.blacklist** **[String]**: Una lista negra, en caso de que desee revocar _ie. Bob_ después de darle el Certificado.
-    * Si **opt.blacklist** starts WITH '~', _ie. '~AlicePub/blacklist'_, SEA lo buscará en ```gun.get('~AlicePub/blacklist').get(Bob.pub).once(value => value === true || value === 1)```
-    * Si **opt.blacklist** comienza SIN '~', _ie. 'blacklist'_, SEA lo buscará en ```gun.get('~YourPub').get('blacklist').get(Bob.pub).once(value => value === true || value === 1)```
+    * Si **opt.blacklist** starts WITH '~', _ie. '~AlicePub/blacklist'_, SEA lo buscará en 
+```gun.get('~AlicePub/blacklist').get(Bob.pub).once(value => value === true || value === 1)```
+
+    * Si **opt.blacklist** comienza SIN '~', _ie. 'blacklist'_, SEA lo buscará en 
+
+```gun.get('~YourPub').get('blacklist').get(Bob.pub).once(value => value === true || value === 1)```
+
     * Si SEA encuentra el **value** and it equals **true** ó **1**, entonces Bob está en la lista negra y SEA no sincronizará sus escrituras.
 
 # ALGUNOS EJEMPLOS
