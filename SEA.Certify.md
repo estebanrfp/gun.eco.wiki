@@ -33,7 +33,7 @@ En este caso, el Path es ```private/deep/deeper```. Algunos ejemplos de patrones
 [^inbox.*, ^projects.*, ^employees.*] // un Array de patterns/rules
 ```
 
-* **authority**: Autoridad certificadora ó Emisor del certificado. Esta es tu priv, o tu Par de claves.
+* **authority**: Autoridad certificadora ó Emisor del certificado. Esta es tu priv, o tu Par de claves. *
 
 * **cb**: Una función callback que se ejecuta después de que se crea un certificado.
 
