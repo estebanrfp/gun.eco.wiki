@@ -43,7 +43,7 @@ gun.get('~'+YourPub).get('private').get('deep').get('deeper').put('secret')
   * **opt.blacklist** **[String]**: Una lista negra, en caso de que desee revocar _ie. Bob_ después de darle el Certificado.
     * Si **opt.blacklist** starts WITH '~', _ie. '~AlicePub/blacklist'_, SEA lo buscará en
 
-```gun.get('~AlicePub/blacklist').get(Bob.pub).once(value => value === true || value === 1)```
+``` gun.get('~AlicePub/blacklist').get(Bob.pub).once(value => value === true || value === 1) ```
 
     * Si **opt.blacklist** comienza SIN '~', _ie. 'blacklist'_, SEA lo buscará en 
 
