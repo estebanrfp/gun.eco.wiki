@@ -38,6 +38,7 @@ En este caso, el Path es ```private/deep/deeper```. Algunos ejemplos de patrones
 * **opt.expiry** **[Integer || Float]**: Una marca de tiempo (ie. _Date.now()+10000_ or _Gun.state()+10000_) para configurar el Certificado para que expire en el futuro.
 
 * Si **opt.expiry** NO ESTÁ CONFIGURADO, el Certificado es válido PERMANENTEMENTE, ¡y esto es peligroso!
+
 * **opt.blacklist** **[String]**: Una lista negra, en caso de que desee revocar _ie. Bob_ después de darle el Certificado.
 
 * Si **opt.blacklist** starts WITH '~', _ie. '~AlicePub/blacklist'_, SEA lo buscará en `gun.get('~AlicePub/blacklist').get(Bob.pub).once(value => value === true || value === 1)`
