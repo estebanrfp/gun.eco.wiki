@@ -26,17 +26,17 @@ SEA.certify(certificants, patterns, authority, cb, opt)
 [^inbox.*, ^projects.*, ^employees.*] // un Array de patterns/rules
 ```
 
-* **authority**: Certificate Authority ó Certificate Issuer. Esta es tu priv, o tu Par de claves.
+* **authority**: Autoridad certificadora ó Emisor del certificado. Esta es tu priv, o tu Par de claves.
 
-* **cb**: Un función callback que se ejecuta después de que se crea un certificado.
+* **cb**: Una función callback que se ejecuta después de que se crea un certificado.
 
-* **opt**: Options of the Certificate. _Opt_ is an object that describe WHEN the Certificate expires, and a BLACKLIST in case you want to revoke access that you gave to someone.
-  * **opt.expiry** **[Integer || Float]**: A timestamp (ie. _Date.now()+10000_ or _Gun.state()+10000_) to set the Certificate to expires in the future.
-    * If **opt.expiry** IS NOT SET, the Certificate is valid PERMANENTLY, and this is dangerous!
-  * **opt.blacklist** **[String]**: A blacklist, in case you want to revoke _ie. Bob_ after giving him the Certificate.
-    * If **opt.blacklist** starts WITH '~', _ie. '~AlicePub/blacklist'_, SEA will look for it at ```gun.get('~AlicePub/blacklist').get(Bob.pub).once(value => value === true || value === 1)```
-    * If **opt.blacklist** starts WITHOUT '~', _ie. 'blacklist'_, SEA will look for it at ```gun.get('~YourPub').get('blacklist').get(Bob.pub).once(value => value === true || value === 1)```
-    * If SEA finds the **value** and it equals **true** or **1**, then Bob is blacklisted and SEA won't sync his writes.
+* **opt**: Opciones del certificado. _Opt_ es un objeto que describe CUÁNDO vence el Certificado, y una LISTA NEGRA en caso de que desee revocar el acceso que le dio a alguien.
+  * **opt.expiry** **[Integer || Float]**: Una marca de tiempo (ie. _Date.now()+10000_ or _Gun.state()+10000_) para configurar el Certificado para que expire en el futuro.
+    * Si **opt.expiry** NO ESTÁ CONFIGURADO, el Certificado es válido PERMANENTEMENTE, ¡y esto es peligroso!
+  * **opt.blacklist** **[String]**: Una lista negra, en caso de que desee revocar _ie. Bob_ después de darle el Certificado.
+    * Si **opt.blacklist** starts WITH '~', _ie. '~AlicePub/blacklist'_, SEA lo buscará en ```gun.get('~AlicePub/blacklist').get(Bob.pub).once(value => value === true || value === 1)```
+    * Si **opt.blacklist** comienza SIN '~', _ie. 'blacklist'_, SEA lo buscará en ```gun.get('~YourPub').get('blacklist').get(Bob.pub).once(value => value === true || value === 1)```
+    * Si SEA encuentra el **value** and it equals **true** or **1**, entonces Bob está en la lista negra y SEA no sincronizará sus escrituras.
 
 # SOME EXAMPLES
 
