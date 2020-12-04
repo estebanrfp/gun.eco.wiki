@@ -36,9 +36,9 @@ SEA.certify(certificants, patterns, authority, cb, opt)
   * **opt.blacklist** **[String]**: Una lista negra, en caso de que desee revocar _ie. Bob_ después de darle el Certificado.
     * Si **opt.blacklist** starts WITH '~', _ie. '~AlicePub/blacklist'_, SEA lo buscará en ```gun.get('~AlicePub/blacklist').get(Bob.pub).once(value => value === true || value === 1)```
     * Si **opt.blacklist** comienza SIN '~', _ie. 'blacklist'_, SEA lo buscará en ```gun.get('~YourPub').get('blacklist').get(Bob.pub).once(value => value === true || value === 1)```
-    * Si SEA encuentra el **value** and it equals **true** or **1**, entonces Bob está en la lista negra y SEA no sincronizará sus escrituras.
+    * Si SEA encuentra el **value** and it equals **true** ó **1**, entonces Bob está en la lista negra y SEA no sincronizará sus escrituras.
 
-# SOME EXAMPLES
+# ALGUNOS EJEMPLOS
 
 ```javascript
 var Alice = await SEA.pair()
@@ -46,19 +46,19 @@ var AliceHusband = await SEA.pair()
 var Bob = await SEA.pair()
 var Dave = await SEA.pair()
 
-// Alice wants to allow Bob and Dave to use write to her "inbox" and "stories" UNTIL TOMORROW
-// On Alice's side:
+// Alice quiere permitir que Bob y Dave usen la escritura en su "bandeja de entrada" e "historias" HASTA EL MAÑANA
+// Del lado de Alice:
 var certificate = await SEA.certify([Bob.pub, Dave.pub], ['^inbox.*', '^stories.*'], Alice.priv, null, {expiry: Gun.state()+(60*60*24*1000), blacklist: 'blacklist'})
 
-// Now on Bob/Dave's side, they can write to Alice's graph using gun.put:
-gun.get('~'+Alice.pub).get('inbox').get('deeper').put('hello world', null, {opt: {cert: certificate}}) // {opt: {cert: certificate}} is how you use Certificate in gun.put
+// Ahora, del lado de Bob/Dave, pueden escribir en el gráfico de Alice usando gun.put:
+gun.get('~'+Alice.pub).get('inbox').get('deeper').put('hello world', null, {opt: {cert: certificate}}) // {opt: {cert: certificate}} así es como se usa el Certificado en gun.put
 
-// Now Alice wants to revoke access of Bob. She has TWO OPTIONS. OPTION 1 is to manage the blacklist by herself.
-user.get('blacklist').get(Bob.pub).put(true) // OPTION 1: She directly manages her blacklist, in her graph.
+// Ahora Alice quiere revocar el acceso de Bob. Tiene DOS OPCIONES. La OPCIÓN 1 es administrar la lista negra por sí misma.
+user.get('blacklist').get(Bob.pub).put(true) // OPTION 1: Ella gestiona directamente su lista negra, en su gráfico.
 
-// OPTION 2: Alice could point the blacklist to her husband's graph:
+// OPCIÓN 2: Alice podría apuntar la lista negra al gráfico de su esposo:
 user.get('blacklist').put({'#': '~'+AliceHusband.pub+'/blacklist'})
 
-// Now on AliceHusband's side, HE can add Bob to his blacklist:
+// Ahora, por parte de AliceHusband, ÉL puede agregar a Bob a su lista negra:
 user.get('blacklist').get(Bob.pub).put(true)
 ```
