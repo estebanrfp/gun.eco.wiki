@@ -41,4 +41,4 @@ Este sitio replica la configuración y el entorno de gun.eco con fines de prueba
 
 - +Otras fuentes de idiomas
 
-Hecho con amor para la comunidad de Gun por @estebanrfp
+Hecho con amor para la comunidad de Gun por [@estebanrfp](https://github.com/estebanrfp)
