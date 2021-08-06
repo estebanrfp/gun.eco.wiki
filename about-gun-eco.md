@@ -16,6 +16,8 @@
 
 - Basado en el concepto "Keep it simple"
 
+- Módulo de scroll line y scroll top
+
 ## lenguaje dinámico desde archivos gists
 
 ### Fuente / documentos
