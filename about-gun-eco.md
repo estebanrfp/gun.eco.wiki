@@ -33,7 +33,7 @@ https://raw.githubusercontent.com/gundb/gun-site/master/langs/menu-json-de.json
 
 ### Sitio para probar nuevas funcionalidades
 
-- https://gun-site-staging.netlify.app/docs/
+- https://gun-docs.netlify.app/
 
 Este sitio replica la configuración y el entorno de gun.eco con fines de prueba.
 
