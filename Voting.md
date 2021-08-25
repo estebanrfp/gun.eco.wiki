@@ -1,3 +1,3 @@
-1 years worth of updates, tons of bug fixes, all that stress is finally done and we're gonna do a launch party for it!
+¡1 año de actualizaciones, toneladas de correcciones de errores, todo ese estrés finalmente se terminó y vamos a hacer una fiesta de lanzamiento para eso!
 
-This is a wiki document that we can all vote on and add the requested features with the highest demand, and be able to rank them!
+Este es un documento wiki que todos podemos votar y agregar las características solicitadas con mayor demanda, ¡y poder clasificarlas!
